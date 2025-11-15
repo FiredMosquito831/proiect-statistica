@@ -1,0 +1,2 @@
+# proiect-statistica
+proiect
