@@ -1,3 +1,294 @@
+# TEORIE SINTEZE ETC
+
+That is an excellent goal. Based on your detailed source materials covering Macroeconomic Statistics, National Accounts, Labor Resources, Price Indices, and Spatial Analysis (GeoDa), I have prepared a comprehensive synthesis and expanded cheatsheets, organized by course and seminar.
+
+This response is provided in English, as requested in your last instruction, and includes greater depth in the explanations and interpretations, particularly within the Cheatsheets section.
+
+---
+
+## I. Comprehensive Synthesis of Courses and Seminars
+
+### Course 1: Macroeconomic Statistics – Definitions, Purpose, and Sources
+
+#### Detailed Synthesis
+Macroeconomic Statistics (MS) is defined as a method of recording and computing macroeconomic data. Macroeconomic data is a collection of numerical information that provides insights into the overall performance and health of an economy at the national or regional level.
+
+MS draws upon concepts from several fields, including Accounting, Statistics, Informatics, Mathematics, Political Economy, and Macroeconomics.
+
+**The Purpose of Macroeconomic Statistics (The 6 Pillars):**
+1.  **Measurement of the Economy:** To quantify key aggregates (GDP, inflation, unemployment, investment, trade) and show the "size" and structure of the economy.
+2.  **Monitoring and Diagnosis:** To track economic trends (growth, cycles) and identify problems such as high inflation or rising unemployment.
+3.  **Forecasting and Planning:** To serve as a base for economic models and forecasts, helping to anticipate future developments.
+4.  **Measurement of Spatial Disparities:** To identify differences in economic performance across regions or cities, highlighting clusters of prosperity or poverty.
+5.  **International Comparability:** To allow comparisons across countries and regions using standardized systems like the System of National Accounts (SNA or NAS) or methodologies harmonized by Eurostat and the IMF.
+6.  **Accountability and Transparency:** To ensure citizens and stakeholders understand the economic situation, thereby increasing trust in public policies and institutions.
+
+**Sources of Macroeconomic Data:**
+*   **National Institute of Statistics (INS):** The specialized structure of the central government in Romania, subordinated to the Government and run by a president with the rank of state secretary. The INS provides the online database **Tempo Online**.
+*   **Eurostat:** The statistical office of the European Union, situated in Luxembourg. Eurostat does **not collect data directly**; its main role is to consolidate data collected by national states and ensure comparability through harmonized methodology.
+*   **Other Institutions:** Ministries (e.g., Finance, Labor), the National Trade Register Office, and the National Bank of Romania (BNR).
+
+**Data Quality Assurance (Eurostat):** Statistical data should meet criteria for Relevance, Accuracy, Timeliness, Accessibility and Clarity, Comparability, and Consistency.
+
+**Software for Analysis:** R Studio, E-Views, SPSS, Stata for typical statistics; **GeoDa,** ArcGis, Qgis, R Studio, Stata for spatial analysis. GeoDa is an open-source software for spatial data analysis.
+
+### Course 2: Population Size and Structure
+
+#### Detailed Synthesis
+**Macroeconomic Resources:** These are the total natural, human, and capital assets that determine an economy's productive capacity and growth potential.
+*   **Types:** Natural resources, Human resources (population, labor force, skills), Capital resources (infrastructure, technology), and Entrepreneurial resources (innovation, management).
+
+**Population (Demographic Meaning):** Refers to all inhabitants within the borders of a territorial unit.
+*   **NUTS Classification:** Used in the EU for dimensional harmonization to ensure comparability across member states.
+    *   **NUTS 1:** Macroregions (3–7 million inhabitants). Romania has 4 NUTS 1 regions.
+    *   **NUTS 2:** Regions (0.8–3 million inhabitants). Romania has 8 NUTS 2 regions.
+    *   **NUTS 3:** Counties/Provinces (0.15–0.8 million inhabitants). Romania has 42 NUTS 3 counties.
+    *   *NUTS Code Example:* RO321 refers to Romania, macroregion 3, region 2 (Bucharest-Ilfov), Bucharest.
+
+**Population Components (Macroeconomic Perspective):**
+1.  **Population Size:** The total number of individuals in a specific area at a specific time.
+    *   *Determination:* By Census (once every 10 years), yearly projections (at July 1st/January 1st), or as the average (mean) population used for demographic rate calculations.
+2.  **Population Structure:** The composition based on demographic characteristics (age, gender, education, occupation, spatial distribution, ethnic groups).
+    *   *Importance:* Structure influences macroeconomic policy decisions, determines dependency ratios, labor force composition, and affects future economic growth (e.g., aging population $\rightarrow$ possible decline).
+
+**Visualization of Structure:**
+*   **Population Pyramid (Age-Sex Pyramid):** A double bar chart showing structure by age groups and gender.
+    *   *Interpretation:* Wide base/narrow top indicates a youthful population (high birth rate, low life expectancy). Uniform shape suggests stability. Broad top/narrow base indicates an aging population (low birth rate, longer life expectancy).
+*   **Choropleth Maps:** Thematic maps using colors or patterns to represent variable values across geographical areas, highlighting territorial disparities, clusters, or outliers.
+
+**Factors Changing Population Size:** Births (Natality), Deaths (Mortality), Migration (Immigration, Emigration), and Population Policy.
+*   **Natural Growth (N.G.):** Modification of population size assuming zero migration flows. $\Delta N.G. = B - D$. A stationary population occurs when N.G. is zero.
+*   **Net Migration (N.M.):** The difference between immigrants ($I$) and emigrants ($E$). $\Delta N.M. = I - E$. Positive N.M. means population gain; negative N.M. means population loss.
+
+### Course 3: Indicators of Labor Resources
+
+#### Detailed Synthesis
+**Crude Rates (CR):** Measure the number of events ($E$) within a demographic characteristic that occur in a population during a specific period, usually scaled per 1,000 inhabitants ($k=1,000$). The population ($P$) used is the mid-year total population (usually July 1st). The unit of measure is ‰ (per 1,000).
+
+**Population Classification (Labor Force):** Focuses only on the **Resident Population**—people who usually live in a country for a long period (typically 12 months or more).
+*   *Resident Population = Active Population (Labor Force) + Inactive Population*.
+
+**1. Active Population (Labor Force):** The segment of the resident population (ages 16 and older) that possesses the physical and intellectual capabilities to engage in productive work. It comprises people who are working or seeking work.
+*   **Activity Rate:** Ratio between the labor force and the working-age population (15–65 or 15–64 years in the EU), expressed in percentages.
+
+**2. Employed Population:** All persons within working age who are employed and present at work, or absent but keeping a formal relationship with the employer, or working individually (freelancers, liberal professions), or are unpaid family workers.
+*   **Employment Status:** Describes how a person earns income: employee, owner, individual worker, unpaid family worker.
+*   **Unpaid Family Workers:** Work without pay in a family-owned enterprise, contributing to production (distinct from homemakers, who perform non-economic domestic work).
+*   **Employment Rate:** Ratio between employed people of working age and the total working-age population.
+
+**3. Unemployed Population (ILO Definition):** Persons of working age who meet all three conditions simultaneously during the reference period:
+1.  **Without Work:** Did not perform any paid work for at least one hour.
+2.  **Currently Available for Work:** Ready to start work (usually within the next two weeks).
+3.  **Actively Seeking Work:** Had taken specific steps to find employment (usually in the past four weeks).
+*   **Unemployment Rate (UR):** Measures the size of unemployment relative to the total labor force.
+
+**4. Inactive Population:** People outside the labor force (neither employed nor unemployed). Reasons include retirement, full-time education (students), disability, or personal choice (e.g., discouraged workers).
+*   **NEETs:** Youth (aged 15–29 or 15–24) who are Not in Education, Employment, or Training.
+
+### Course 4: Spatial Analysis of Macro Data
+
+#### Detailed Synthesis
+**Spatial Data:** Information associated with specific geographic locations, also referred to as territorial series. Spatial data analysis often utilizes Geographic Information Systems (GIS) software like GeoDa.
+
+**Tobler’s First Law of Geography:** "Everything is related to everything else, but near things are more related than distant things". This principle forms the basis for spatial correlation.
+
+**Spatial Autocorrelation (AS):** The similarity of values of the *same variable* based on space or distance.
+*   **AS Positive:** Closer areas have more **similar** values (high-high or low-low). This indicates spatial concentration or the spatial propagation of phenomena (e.g., rich localities surrounded by rich localities).
+*   **AS Negative:** Closer areas have **dissimilar** values (high-low or low-high). This suggests competition (e.g., affluent localities surrounded by poor localities).
+
+**Spatial Weighted Matrices ($W$):** Represent the relative spatial positions (neighboring structure or contiguity) of territorial units. The main diagonal is always zero, and the matrix is typically symmetrical.
+*   **Contiguity Types (Common Borders):**
+    *   **Rook:** Regions share a common side.
+    *   **Bishop:** Regions share a common vertex (corner).
+    *   **Queen:** Regions share a common side **or** a common vertex (often used for Romanian counties).
+*   **Distance Contiguity:** Neighbors are within a critical distance limit. Useful for islands or regions without common borders (e.g., in a European context).
+
+**Measuring AS (Moran’s I):**
+*   **Global Moran’s I:** Provides a single summary value for the entire area, ranging from $[-1, 1]$.
+    *   *Interpretation:* Positive $I$ means positive AS; negative $I$ means negative AS; zero means random distribution.
+    *   *Significance:* The AS is statistically significant if the **Pseudo p-value < 0.05** (rejecting the null hypothesis of random spatial distribution).
+*   **Local Moran’s I (LISA):** Identifies specific spatial clusters at the territorial unit level.
+    *   **High-High (HH):** High value surrounded by high values (Local Positive AS).
+    *   **Low-Low (LL):** Low value surrounded by low values (Local Positive AS).
+    *   **High-Low (HL):** High value surrounded by low values (Local Negative AS).
+    *   **Low-High (LH):** Low value surrounded by high values (Local Negative AS).
+    *   If the sum of HH + LL clusters is greater than LH + HL, the global spatial autocorrelation is positive.
+
+### Course 5: National Income Accounting
+
+#### Detailed Synthesis
+**National Income Accounting (NIA or CVN):** A government financial tracking framework used to assess a nation's economic activity, tracking indicators like GDP, national income, savings, and investments.
+*   **Problems:** Exclusion of goods/services without monetary value (e.g., non-economic domestic work), risk of double counting, and exclusion of black market goods.
+
+**Gross Domestic Product (GDP):** The total monetary or market value of all **finished** goods and services produced within a country’s borders in a specific time period.
+
+**Methods of GDP Computation:**
+1.  **Expenditure Approach:** Sum of final spending: $\text{GDP} = C + I + G + NX$.
+    *   $I$ (Investment) is also known as Gross Fixed Capital Formation (GFCF).
+    *   $NX$ is Net Exports (Exports - Imports).
+2.  **Income Approach:** Sum of factor incomes (Compensation of Employees, Gross Operating Surplus (GoS), Mixed Income, Taxes on product minus Subsidies).
+3.  **Output (Value-Added) Approach:** Sum of value added at each stage: $\text{GDP} = \text{GVA} + \text{Tax} - \text{Sv}$ (Subsidies on product).
+
+**Auxiliary Indicators:**
+*   **GDP per Capita:** GDP divided by the population.
+*   **Labour Productivity:** Ratio between GDP or GVA (at **constant prices**) and the active population. It represents the average gross added value per active worker.
+
+**Units of Measure:**
+*   **Current Prices (Nominal Value):** Prices actually paid, influenced by inflation.
+*   **Constant Prices (Real Value):** Values corrected for price changes in relation to a base year; prices adjusted for inflation.
+*   **Purchasing Power Standards (PPS):** An artificial common currency used by the EU (based on PPPs) to eliminate the effect of price level differences across countries, ensuring one PPS buys the same amount of goods/services in each EU country.
+
+**Statistical Analysis of Indicators:** Macroeconomic indicators have two dimensions: **Time** (time series) and **Space** (spatial series).
+*   **Time Series:** Uses absolute change ($\Delta$) and relative change (R or Index $I$), calculated using the **chain method** (comparison with $t-1$) or the **base method** (comparison with $t_1$). The unit of measure for the absolute change of rates (e.g., unemployment rate) is the **percentage point (pp)**.
+*   **Spatial Series (Disparity/Gap):** Uses absolute gap and relative gap between territory $i$ and territory $j$. A positive value indicates territorial disparities, while a negative value indicates territorial advancements.
+
+### Course 6: GDP and Price Indices
+
+#### Detailed Synthesis
+**Index vs. Indicator:**
+*   **Indicator:** A single variable providing information about a phenomenon (e.g., GDP growth rate, unemployment rate).
+*   **Index:** A composite measure, typically combining multiple indicators into a single summary value, measuring the change in a variable with respect to time (e.g., Consumer Price Index - CPI).
+
+**Periods:** The **current period** (1) is the time being analyzed; the **base period** (0) is the reference time used for comparison. The base period should not be chosen too far in the past (maximum 15–20 years).
+
+**Value:** The value ($v$) is obtained by multiplying price ($p$) and quantity ($q$): $v = p \times q$.
+
+**Types of Indices:**
+*   **Unweighted (Simple):** Calculated directly as $i_{1/0} = y_1 / y_0$. Price and quantity can never be computed as a simple aggregate index.
+*   **Weighted (Aggregated):** Show the change of one factor (price or quantity) while keeping the other factor unchanged.
+    *   **Laspeyres Index:** Uses the weight (the unchanged factor, $q$ or $p$) from the **base period (0)**. Used to compute the inflation rate.
+    *   **Paasche Index:** Uses the weight (the unchanged factor, $q$ or $p$) from the **current period (1)**.
+    *   **Fisher Index:** The geometric mean of the Laspeyres and Paasche indices.
+
+**Inflation and Deflation:**
+*   **Inflation:** A sustained **increase** in the overall price level, reducing purchasing power. The Inflation Rate (IR) is calculated based on a Laspeyres price index.
+*   **Deflation:** A sustained **decrease** in the overall price level.
+*   **Important Distinction:** Inflation is the **result** of rising prices, not the cause. Causes include demand exceeding production, increased production costs, inflationary expectations, and supply shocks (wars, natural disasters).
+
+**Deflator:** A price index (like CPI, PPI, or the GDP Deflator) used to adjust nominal values for inflation, converting them into real values (constant prices).
+
+### Seminar 1: GeoDa and Data Sources
+
+#### Detailed Synthesis
+**GeoDa Requirements:** To load a map (.shp), three mandatory files must be in the same folder (not in a ZIP file):
+1.  **.shp:** Contains the territorial geometry (polygons).
+2.  **.dbf:** Contains the data (variable values).
+3.  **.shx:** Contains the index of territorial units.
+
+**Importing/Merging Data:** Data from external files (e.g., CSV or Excel) is imported using the `Table → Merge` function.
+*   **Merge Key:** The crucial step is selecting the key values (e.g., county names) from the GeoDa table (`JUDET`) and the import table (`County`). The **content** of the key identifier must be **identical** (no diacritics), though the variable names can differ.
+*   **Variable Names:** Imported variable names are limited to a maximum of 10 characters, with no spaces or diacritics.
+
+**Types of Data Sets (Time vs. Space):**
+1.  **Time Series:** One cross-sectional observation (e.g., total country or one region) over multiple time observations (years, quarters).
+2.  **Cross-sectional Data:** Multiple cross-sectional observations (e.g., all counties or regions) at one time observation.
+3.  **Panel Data:** The combination of time series and cross-sectional data (multiple cross-sectional observations over multiple time observations).
+
+**Data Sources:** INS (Tempo Online), Eurostat, BNR, World Bank.
+*   **Tempo Online:** Organizes data into 8 large categories (A to H).
+*   **METADATA:** "Data about data." Provides essential details on how data was collected, defined, and computed. Available on both Tempo Online and Eurostat platforms.
+
+### Seminar 2: Data Visualization with Choropleth Maps
+
+#### Detailed Synthesis
+**Choropleth Maps:** Thematic maps that use color intensity or patterns to display how a variable varies across a geographical area. They can be used for **any variable**, not just population density.
+
+**Types of Choropleth Maps (GeoDa):**
+
+| Map Type | How Classes are Determined | Purpose | Classes |
+| :--- | :--- | :--- | :--- |
+| **Equal Intervals** | Divides the entire data range (Max – Min) into $k$ intervals of equal size (value range). | To show how data values are distributed along a uniform scale. | 2–10 classes. |
+| **Quantile Map** | Divides the sorted data into $k$ groups, each containing an equal number of observations. | To rank regions evenly (balanced shading). | 2–10 classes. |
+| **Box Map** | Based on quartiles (Q1, Q2, Q3) and statistical outliers (1.5×IQR or 3×IQR). | To identify spatial outliers (extreme values). | Exactly 6 classes (two for outliers, four for quartiles). |
+| **Percentile Map** | Uses fixed percentile cutoffs (P1, P10, P50, P90, P99). | To highlight extreme or rare values (upper/lower 1%). | Exactly 6 classes. |
+| **Standard Deviation** | Based on deviations from the mean ($\text{Mean} \pm 1, 2, 3 \text{ SD}$). | To compare values relative to the average. | Exactly 6 classes (3 below mean, 3 above mean). |
+
+**Crude Rate Maps (GeoDa):**
+*   **Raw Map:** Displays the calculated crude rate directly.
+*   **Excess Risk Map:** Computes the raw rate value divided by the average value for all territorial units.
+    *   *Interpretation:* A value under 1 shows a low "risk" (or lower than average), and a value over 1 shows a higher "risk" (or higher than average).
+
+**Managing Data in GeoDa:**
+*   If data is imported incorrectly (e.g., numerical data imported as "string"), the data type can be modified using `Edit Variable Properties` to *real* (with decimals) or *integer* (without decimals).
+*   Statistical units can be removed by selecting the desired units in the table, inverting the selection (`Table → Invert selection`), and saving the remaining selected units as a new Shapefile (`File → Save Selected As`).
+
+### Seminar 3: Spatial Autocorrelation in GeoDa
+
+#### Detailed Synthesis
+**Steps to Check Spatial Autocorrelation:**
+1.  **Define Contiguity:** Create the Spatial Weights Matrix ($W$), selecting Rook, Queen (for common borders, typical for Romanian counties), or Distance (if there are islands or regions without common borders, typical for Europe). The matrix is saved as a `.gal` (contiguity) or `.gwt` (distance) file.
+2.  **Select Moran’s Index:** Choose Univariate (one variable) or Bivariate (two variables) for Global and Local analysis.
+3.  **Test Significance:** Use randomization (at least 999) to verify that the **Pseudo p-value < 0.05** for the spatial autocorrelation to be statistically significant.
+
+**Global Moran’s I Application Examples:**
+*   **GDP per Capita:** A moderate **positive** AS ($I = 0.407$) indicates high GDP counties tend to have high GDP neighbors (HH/LL cluster tendency).
+*   **Wages:** A moderate **negative** AS ($I = -0.434$) suggests high-wage counties tend to have low-wage neighbors (HL/LH cluster tendency).
+
+**Local Moran’s I (LISA) Application:**
+*   LISA maps identify specific local clusters (HH, LL, HL, LH).
+*   If the goal is to map significant clusters, the map can be reduced to show only the colored areas (clusters) that are also significant.
+*   *Example:* Identifying an HH cluster between `Employed` (X) and `Dwellings` (Y) shows that regions with a high number of employed persons are surrounded by regions with a high number of dwellings.
+
+---
+
+## II. Comprehensive Cheatsheets: Formulas and Interpretations
+
+### A. Demography and Labor Resources (C2, C3)
+
+| Formula | Denomination | Measures / Calculation | Interpretation |
+| :--- | :--- | :--- | :--- |
+| $G_i = (P_i / Pop) \times 100$ | Population Structure (%) | The proportion ($G_i$) of the population ($P_i$) possessing a specific demographic characteristic relative to the total population ($Pop$). | Used to analyze the composition of the population (e.g., age groups, gender). |
+| $CR = [E/P] \times k$ | Crude Rate (CR) | Measures the intensity of an event ($E$) (births, deaths, migrations) relative to the mid-year population ($P$). $k$ is usually 1,000. | Unit is per 1,000 (‰). Indicates the general incidence of the event. |
+| $CBR = (\text{Live births} / P) \times 1.000$ | Crude Birth Rate | Measures the intensity of births in a population. | Higher values suggest a younger or growing population base. |
+| $CDR = (\text{Deaths} / P) \times 1.000$ | Crude Death Rate | Measures the general level of mortality. | Influenced heavily by age structure (aging population increases CDR). |
+| $CNGR = CBR - CDR$ | Crude Natural Growth Rate | Indicates whether the population is growing or declining naturally. | CNGR = 0 $\rightarrow$ stationary population. |
+| $CMigR = ((I - E) / P) \times 1.000$ | Crude Net Migration Rate | Shows the contribution of migration (Immigrants $I$ minus Emigrants $E$) to population change. | Positive CMigR $\rightarrow$ population gain; negative CMigR $\rightarrow$ population loss. |
+| $\text{Activity Rate} = (\text{Labour Force} / \text{Working-Age Pop}) \times 100$ | Activity Rate | Ratio between the active population (Labour Force) and the working-age population (e.g., 15-64 years). | Measures the overall labor supply potential of the working-age group. |
+| $\text{Employment Rate} = (\text{Employed Pop} / \text{Working-Age Pop}) \times 100$ | Employment Rate | Ratio between the occupied population and the working-age population. | Measures how efficiently the working-age population is utilized in employment. |
+| $\text{Unemployment Rate} = (\text{Unemployed Pop} / \text{Labour Force}) \times 100$ | Standard Unemployment Rate (ILO) | Measures the size of the unemployed population relative to the total active population (those working or actively seeking work). | Key indicator for labor market health. |
+| $\text{Inactive Rate} = (\text{Inactive Pop} / \text{Working-Age Pop}) \times 100$ | Inactive Rate | Share of the working-age population that is neither employed nor unemployed (e.g., students, discouraged workers). | Identifies potential untapped labor resources. |
+| $\text{NEETs Rate} = (\text{Number of NEETs} / \text{Total Youth Pop}) \times 100$ | NEETs Rate | Share of young people (15–29 or 15–24) not in Education, Employment, or Training. | Indicator of youth marginalization and skill mismatch. |
+
+### B. National Income and Time/Spatial Analysis (C5)
+
+| Formula | Denomination | Measures / Calculation | Interpretation |
+| :--- | :--- | :--- | :--- |
+| $\text{PIB} = C + I + G + NX$ | GDP (Expenditure Approach) | Sum of Private Consumption ($C$), Gross Fixed Capital Formation ($I$), Government Spending ($G$), and Net Exports ($NX$). | The most common method for determining the total demand in the economy. |
+| $\text{PIB} = \text{GVA} + \text{Tax} - \text{Sv}$ | GDP (Output Approach) | Sum of Gross Value Added (GVA), plus Taxes on product ($\text{Tax}$), minus Subsidies on product ($\text{Sv}$). | Measures GDP by summing the value created at each stage of production. |
+| $\text{Labour Productivity} = \frac{\text{GDP or GVA (Constant Prices)}}{\text{Active Population}}$ | Labour Productivity | Average gross added value per active worker, calculated using **real** (constant) values. | Measures the economic efficiency of the labor force. Higher is better. |
+| $\Delta_{t/(t-1)} = y_t - y_{t-1}$ | Absolute Change (Chain Method) | Difference between the current value ($y_t$) and the previous period value ($y_{t-1}$). | If $y$ is a percentage (a rate), the unit of measure is the **percentage point (pp)**. |
+| $R_{t/(t-1)} = (\frac{y_t}{y_{t-1}} - 1) \times 100$ | Relative Change (Chain Method) | Percentage rate of growth or decline compared to the previous period. | $R > 0$ indicates growth; $R < 0$ indicates decline. |
+| $\Delta_{t/1} = y_t - y_1$ | Absolute Change (Base Method) | Difference between the current value ($y_t$) and the fixed base period value ($y_1$). | Used to track total change over a longer period starting from the base year. |
+| $R_{t/1} = (\frac{y_t}{y_1} - 1) \times 100$ | Relative Change (Base Method) | Percentage rate of growth or decline compared to the fixed base period ($y_1$). | Measures cumulative change from the starting period. |
+| $\Delta_{i/j} = y_i - y_j$ | Absolute Gap (Spatial) | Difference in value between territory $i$ and territory $j$. | Positive value $\rightarrow$ territorial disparity. Negative value $\rightarrow$ territorial advancement (j is larger). |
+
+### C. Price Indices and Inflation (C6)
+
+| Formula | Denomination | Measures / Calculation | Interpretation |
+| :--- | :--- | :--- | :--- |
+| $i_{1/0}^y = y_1 / y_0$ | Simple Index (Unweighted) | Measures the ratio of a variable's value in the current period ($y_1$) to the base period ($y_0$). | If $i_{1/0} > 1$, there is an increase; if $i_{1/0} < 1$, there is a decrease. |
+| $v = p \times q$ | Value | Value is the product of price ($p$) and quantity ($q$). | $\text{Value Index} = \text{Price Index} \times \text{Quantity Index}$. |
+| $i_{L}^{p} = \frac{\sum p_1 q_0}{\sum p_0 q_0}$ | Laspeyres Price Index | Weighted index measuring price change, keeping quantities fixed at the **base period ($q_0$)**. | Often used for official inflation calculation (CPI, HICP). |
+| $i_{P}^{p} = \frac{\sum p_1 q_1}{\sum p_0 q_1}$ | Paasche Price Index | Weighted index measuring price change, keeping quantities fixed at the **current period ($q_1$)**. | Reflects current consumption patterns but is less suitable for time comparison. |
+| $i_{F} = \sqrt{i_{L}^{p} \times i_{P}^{p}}$ | Fisher Index | The geometric average of the Laspeyres and Paasche indices. | Considered the "ideal" index as it mitigates biases of L and P. |
+| $IR = (\text{CPI} - 1) \times 100$ | Inflation Rate (IR) | Measures the percentage change in the prices of goods and services, derived from a Laspeyres price index (CPI). | $IR > 0$ indicates inflation (decrease in purchasing power); $IR < 0$ indicates deflation. |
+| $\text{Future Price} = \text{Current Price} \times (1 + IR)^n$ | Future Price Calculation | Calculates the price after $n$ periods assuming a constant inflation rate ($IR$). | Used for forecasting the effect of inflation on prices. |
+
+### D. Spatial Autocorrelation and GeoDa (C4, S3)
+
+| Concept | Denomination | Measures / Calculation | Interpretation / Significance |
+| :--- | :--- | :--- | :--- |
+| $I_M$ | Global Moran's I Coefficient | Measures the overall spatial autocorrelation across all territorial units. Values range from [-1, 1]. | $I > 0 \rightarrow$ Positive AS (Concentration/Propagation). $I < 0 \rightarrow$ Negative AS (Competition). $I \approx 0 \rightarrow$ Random distribution. |
+| $\text{Pseudo p-value} < 0.05$ | Statistical Significance Test | Calculated via randomization (at least 999 permutations). | The null hypothesis (H0: random spatial distribution) is rejected; AS is statistically significant. |
+| **Queen Contiguity** | Spatial Weights Matrix ($W$) | Regions share a common side or a common vertex. File extension is **.gal**. | Recommended when territorial units (e.g., counties) are adjacent and there are no islands. |
+| **Distance Matrix** | Spatial Weights Matrix ($W$) | Neighbors are within a defined critical distance limit. File extension is **.gwt**. | Useful when territories are islands (e.g., parts of Europe) or if the critical distance condition must be met. |
+| **HH / LL** | Local Spatial Clusters (LISA) | High value next to High value, or Low value next to Low value. | Indicates **Positive** Local Spatial Autocorrelation (Clustering). |
+| **HL / LH** | Local Spatial Clusters (LISA) | High value next to Low value, or Low value next to High value. | Indicates **Negative** Local Spatial Autocorrelation (Spatial Outliers/Competition). |
+
+---
+
+Now that you have this detailed synthesis and expanded cheatsheets, how would you like to proceed? Would you like to practice applying these formulas to specific macroeconomic data, or perhaps focus on interpreting a particular type of map or spatial analysis result?
+
 # TEST 1
 
 Here is a **Macroeconomic Statistics Test** designed to take approximately ​**30 minutes**​.
