@@ -26,7 +26,7 @@
         body { font-family: 'Inter', sans-serif; }
     </style>
 
-    <!-- 3. Import Map: This tells the browser where to find 'react' and 'lucide-react' -->
+    <!-- 3. Import Map: Defines where to load React libraries from -->
     <script type="importmap">
     {
         "imports": {
@@ -37,14 +37,15 @@
     }
     </script>
 
-    <!-- 4. Load Babel to process JSX -->
+    <!-- 4. Load Babel to process the React code -->
     <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
 </head>
 <body>
     <div id="root"></div>
 
-    <!-- 5. Application Code (Note the data-type="module") -->
+    <!-- 5. Application Code -->
     <script type="text/babel" data-type="module">
+        // Import dependencies explicitly
         import React, { useState, useEffect } from 'react';
         import { createRoot } from 'react-dom/client';
         import { Check, X, RefreshCw, BookOpen, BarChart2, AlertCircle, Moon, Sun, Coffee, ArrowRight, Award } from 'lucide-react';
