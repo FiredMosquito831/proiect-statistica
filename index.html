@@ -1,12 +1,12 @@
 import React, { useState, useEffect } from 'react';
-import { Check, X, RefreshCw, BookOpen, BarChart2, AlertCircle } from 'lucide-react';
+import { Check, X, RefreshCw, BookOpen, BarChart2, AlertCircle, Moon, Sun, Coffee, ArrowRight, Award } from 'lucide-react';
 
 // ------------------------------------------------------------------
 // DATA EXTRACTION - EXTENDED QUESTION BANK
 // ------------------------------------------------------------------
 
 const rawQuestions = [
-  // --- SET 1: Spatial Analysis & GeoDa (Questions 1-30 from prompt) ---
+  // --- SET 1: Spatial Analysis & GeoDa ---
   {
     id: 's1_1',
     question: "According to Tobler's First Law of Geography:",
@@ -97,7 +97,7 @@ const rawQuestions = [
     ],
     answer: 3 // d
   },
-  // ... Part II: Population & Labour Force (from Set 1) ...
+  // ... Part II: Population & Labour Force ...
   {
     id: 's1_11',
     question: "How is the 'Natural Population Growth' calculated?",
@@ -198,7 +198,7 @@ const rawQuestions = [
     ],
     answer: 2 // c
   },
-  // ... Part III: National Accounts (from Set 1) ...
+  // ... Part III: National Accounts ...
   {
     id: 's1_21',
     question: "Which approach calculates GDP as: Consumption + Investment + Government Spending + Net Exports?",
@@ -1702,12 +1702,19 @@ export default function App() {
   const [selectedQuestions, setSelectedQuestions] = useState([]);
   const [userAnswers, setUserAnswers] = useState({}); // { questionId: optionIndex }
   const [score, setScore] = useState({ correct: 0, wrong: 0, total: 0 });
+  const [darkMode, setDarkMode] = useState(false);
+
+  // Effect to toggle dark class on body/html if needed, but here we wrap in a div
+  useEffect(() => {
+    if (darkMode) {
+      document.documentElement.classList.add('dark');
+    } else {
+      document.documentElement.classList.remove('dark');
+    }
+  }, [darkMode]);
 
   const startTest = () => {
-    // 1. Shuffle all raw questions
     const shuffled = [...rawQuestions].sort(() => 0.5 - Math.random());
-    
-    // 2. Slice the requested number
     const actualNum = Math.min(numQuestions, rawQuestions.length);
     const subset = shuffled.slice(0, actualNum);
     
@@ -1751,59 +1758,157 @@ export default function App() {
     setUserAnswers({});
   };
 
-  // ------------------------------------------------------------------
-  // RENDER HELPERS
-  // ------------------------------------------------------------------
-
   const getOptionClass = (q, optIndex) => {
     if (appState !== 'results') {
-      // Normal test mode
       return userAnswers[q.id] === optIndex
-        ? "bg-blue-100 border-blue-500 text-blue-800 ring-1 ring-blue-500"
-        : "bg-white hover:bg-gray-50 border-gray-200 text-gray-700";
+        ? "bg-indigo-100 border-indigo-500 text-indigo-800 dark:bg-indigo-900/50 dark:border-indigo-400 dark:text-indigo-100 ring-1 ring-indigo-500 dark:ring-indigo-400"
+        : "bg-white dark:bg-gray-800 hover:bg-gray-50 dark:hover:bg-gray-700 border-gray-200 dark:border-gray-700 text-gray-700 dark:text-gray-200";
     } else {
-      // Results mode
       const isSelected = userAnswers[q.id] === optIndex;
       const isCorrect = q.answer === optIndex;
 
       if (isCorrect) {
-        return "bg-green-100 border-green-500 text-green-800 font-medium ring-1 ring-green-500";
+        return "bg-emerald-100 border-emerald-500 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-100 dark:border-emerald-400 font-medium ring-1 ring-emerald-500";
       }
       if (isSelected && !isCorrect) {
-        return "bg-red-100 border-red-500 text-red-800 ring-1 ring-red-500";
+        return "bg-rose-100 border-rose-500 text-rose-800 dark:bg-rose-900/40 dark:text-rose-100 dark:border-rose-400 ring-1 ring-rose-500";
       }
-      return "bg-gray-50 border-gray-200 text-gray-400 opacity-60";
+      return "bg-gray-50 dark:bg-gray-800/50 border-gray-200 dark:border-gray-700 text-gray-400 dark:text-gray-500 opacity-60";
     }
   };
 
   // ------------------------------------------------------------------
-  // SCREEN: SETUP
+  // REUSABLE COMPONENTS
   // ------------------------------------------------------------------
-  if (appState === 'setup') {
-    return (
-      <div className="min-h-screen bg-slate-50 flex items-center justify-center p-4 font-sans">
-        <div className="bg-white max-w-md w-full rounded-xl shadow-lg overflow-hidden border border-slate-200">
-          <div className="bg-blue-600 p-6 text-center">
-            <BookOpen className="w-12 h-12 text-white mx-auto mb-3 opacity-90" />
-            <h1 className="text-2xl font-bold text-white">Macro & Spatial Stats</h1>
-            <p className="text-blue-100 mt-1 text-sm">Practice Exam Simulator</p>
-          </div>
-          
-          <div className="p-8 space-y-6">
-            <div className="bg-blue-50 p-4 rounded-lg border border-blue-100 text-sm text-blue-800">
-              <p className="flex items-start gap-2">
-                <AlertCircle className="w-4 h-4 mt-0.5 shrink-0" />
-                <span>
-                  Database contains <strong>{rawQuestions.length}</strong> unique questions extracted from your documents.
-                </span>
-              </p>
-            </div>
 
-            <div>
-              <label className="block text-sm font-semibold text-gray-700 mb-2">
-                Number of Questions
-              </label>
-              <div className="flex items-center gap-4">
+  const ThemeToggle = () => (
+    <button 
+      onClick={() => setDarkMode(!darkMode)}
+      className="p-2 rounded-full bg-gray-100 dark:bg-gray-700 text-gray-600 dark:text-yellow-300 hover:bg-gray-200 dark:hover:bg-gray-600 transition-colors"
+      title="Toggle Dark Mode"
+    >
+      {darkMode ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
+    </button>
+  );
+
+  // Sidebar / Right Column Content
+  const SidebarContent = () => (
+    <div className="bg-white dark:bg-gray-800 rounded-2xl shadow-sm border border-gray-200 dark:border-gray-700 p-6 sticky top-24">
+      <div className="mb-6 text-center">
+        <div className="w-16 h-16 bg-indigo-100 dark:bg-indigo-900/50 rounded-full flex items-center justify-center mx-auto mb-3">
+          {appState === 'results' ? <Award className="w-8 h-8 text-indigo-600 dark:text-indigo-400" /> : <Coffee className="w-8 h-8 text-indigo-600 dark:text-indigo-400" />}
+        </div>
+        <h3 className="text-lg font-bold text-gray-900 dark:text-white">
+          {appState === 'results' ? 'Great Job!' : 'Study Session'}
+        </h3>
+        <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">
+          {appState === 'results' ? 'Here is how you did' : 'Stay focused, you got this!'}
+        </p>
+      </div>
+
+      <div className="space-y-4">
+        <div className="bg-gray-50 dark:bg-gray-700/50 rounded-xl p-4 flex justify-between items-center">
+          <span className="text-sm text-gray-600 dark:text-gray-300">Progress</span>
+          <span className="font-bold text-indigo-600 dark:text-indigo-400">
+            {appState === 'results' ? '100%' : `${Math.round((Object.keys(userAnswers).length / score.total) * 100)}%`}
+          </span>
+        </div>
+        
+        {appState === 'test' && (
+          <div className="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2.5 mb-6">
+            <div 
+              className="bg-indigo-600 h-2.5 rounded-full transition-all duration-500" 
+              style={{ width: `${(Object.keys(userAnswers).length / score.total) * 100}%` }}
+            ></div>
+          </div>
+        )}
+
+        {appState === 'results' && (
+           <div className="grid grid-cols-2 gap-3 mb-4">
+             <div className="p-3 bg-green-50 dark:bg-green-900/20 rounded-lg text-center border border-green-100 dark:border-green-800">
+                <div className="text-2xl font-bold text-green-600 dark:text-green-400">{score.correct}</div>
+                <div className="text-xs text-green-800 dark:text-green-300 uppercase font-semibold tracking-wider">Correct</div>
+             </div>
+             <div className="p-3 bg-red-50 dark:bg-red-900/20 rounded-lg text-center border border-red-100 dark:border-red-800">
+                <div className="text-2xl font-bold text-red-600 dark:text-red-400">{score.wrong}</div>
+                <div className="text-xs text-red-800 dark:text-red-300 uppercase font-semibold tracking-wider">Wrong</div>
+             </div>
+           </div>
+        )}
+
+        <div className="pt-2 space-y-3">
+          {appState === 'test' ? (
+            <button
+              onClick={finishTest}
+              className="w-full py-3 bg-gray-900 dark:bg-indigo-600 hover:bg-black dark:hover:bg-indigo-700 text-white rounded-xl font-semibold transition-all shadow-md flex items-center justify-center gap-2"
+            >
+              Finish Test <Check className="w-4 h-4" />
+            </button>
+          ) : (
+            <button
+              onClick={resetApp}
+              className="w-full py-3 bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl font-semibold transition-all shadow-md flex items-center justify-center gap-2"
+            >
+              New Test <RefreshCw className="w-4 h-4" />
+            </button>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+
+  // ------------------------------------------------------------------
+  // MAIN RENDER
+  // ------------------------------------------------------------------
+
+  return (
+    <div className={`min-h-screen transition-colors duration-300 bg-gray-50 dark:bg-gray-900 font-sans text-gray-900 dark:text-gray-100 ${darkMode ? 'dark' : ''}`}>
+      
+      {/* Header */}
+      <header className="bg-white/80 dark:bg-gray-800/80 backdrop-blur-md border-b border-gray-200 dark:border-gray-700 sticky top-0 z-20">
+        <div className="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+          <div className="flex items-center gap-3">
+            <div className="bg-indigo-600 p-2 rounded-lg">
+              <BookOpen className="text-white w-5 h-5" />
+            </div>
+            <span className="font-bold text-xl tracking-tight text-gray-800 dark:text-white hidden sm:block">
+              MacroStats<span className="text-indigo-600 dark:text-indigo-400">Prep</span>
+            </span>
+          </div>
+          <div className="flex items-center gap-4">
+            <ThemeToggle />
+          </div>
+        </div>
+      </header>
+
+      {/* Setup Screen */}
+      {appState === 'setup' && (
+        <div className="max-w-md mx-auto mt-12 px-4">
+          <div className="bg-white dark:bg-gray-800 rounded-3xl shadow-xl border border-gray-100 dark:border-gray-700 overflow-hidden">
+            <div className="bg-gradient-to-br from-indigo-600 to-purple-700 p-10 text-center relative overflow-hidden">
+              <div className="absolute top-0 left-0 w-full h-full opacity-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+              <Coffee className="w-16 h-16 text-white/90 mx-auto mb-4" />
+              <h1 className="text-3xl font-bold text-white mb-2">Study Time!</h1>
+              <p className="text-indigo-100 text-sm font-medium">Grab a coffee, get comfy, and let's ace this.</p>
+            </div>
+            
+            <div className="p-8 space-y-8">
+              <div className="bg-indigo-50 dark:bg-indigo-900/30 p-4 rounded-2xl border border-indigo-100 dark:border-indigo-800 text-sm text-indigo-800 dark:text-indigo-200">
+                <p className="flex items-center gap-3">
+                  <AlertCircle className="w-5 h-5 shrink-0" />
+                  <span>
+                    Bank contains <strong>{rawQuestions.length}</strong> questions from all your uploaded PDFs.
+                  </span>
+                </p>
+              </div>
+
+              <div>
+                <label className="flex justify-between text-sm font-bold text-gray-700 dark:text-gray-300 mb-4">
+                  <span>Question Count</span>
+                  <span className="text-indigo-600 dark:text-indigo-400 bg-indigo-50 dark:bg-indigo-900/50 px-3 py-1 rounded-full">
+                    {numQuestions}
+                  </span>
+                </label>
                 <input 
                   type="range" 
                   min="5" 
@@ -1811,162 +1916,148 @@ export default function App() {
                   step="1"
                   value={numQuestions}
                   onChange={(e) => setNumQuestions(parseInt(e.target.value))}
-                  className="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-blue-600"
+                  className="w-full h-2 bg-gray-200 dark:bg-gray-700 rounded-lg appearance-none cursor-pointer accent-indigo-600"
                 />
-                <span className="text-xl font-bold text-blue-600 min-w-[2.5rem] text-right">
-                  {numQuestions}
-                </span>
-              </div>
-              <div className="flex justify-between text-xs text-gray-400 mt-1">
-                <span>5</span>
-                <span>{rawQuestions.length}</span>
-              </div>
-            </div>
-
-            <button 
-              onClick={startTest}
-              className="w-full py-3 px-4 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-lg shadow transition-colors flex items-center justify-center gap-2"
-            >
-              Start Test
-            </button>
-          </div>
-        </div>
-      </div>
-    );
-  }
-
-  // ------------------------------------------------------------------
-  // SCREEN: TEST & RESULTS (Combined View)
-  // ------------------------------------------------------------------
-  return (
-    <div className="min-h-screen bg-slate-50 pb-12 font-sans">
-      {/* Header */}
-      <header className="bg-white border-b border-slate-200 sticky top-0 z-10 shadow-sm">
-        <div className="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <BarChart2 className="text-blue-600 w-5 h-5" />
-            <span className="font-bold text-gray-800 hidden sm:block">Spatial & Macro Exam</span>
-          </div>
-          
-          {appState === 'test' ? (
-            <div className="text-sm font-medium text-gray-600 bg-gray-100 px-3 py-1 rounded-full">
-              Question {Object.keys(userAnswers).length} / {score.total} Answered
-            </div>
-          ) : (
-             <div className="flex items-center gap-3">
-                <div className="text-sm font-bold text-green-600 flex items-center gap-1">
-                  <Check className="w-4 h-4" /> {score.correct}
+                <div className="flex justify-between text-xs text-gray-400 mt-2 font-medium">
+                  <span>5</span>
+                  <span>{rawQuestions.length}</span>
                 </div>
-                <div className="text-sm font-bold text-red-600 flex items-center gap-1">
-                  <X className="w-4 h-4" /> {score.wrong}
-                </div>
-             </div>
-          )}
-        </div>
-      </header>
+              </div>
 
-      {/* Results Summary Banner */}
-      {appState === 'results' && (
-        <div className="bg-white border-b border-slate-200 py-8 mb-6">
-          <div className="max-w-3xl mx-auto px-4 text-center">
-            <h2 className="text-3xl font-bold text-gray-800 mb-2">
-              {Math.round((score.correct / score.total) * 100)}% Score
-            </h2>
-            <p className="text-gray-500 mb-6">
-              You answered {score.correct} correctly out of {score.total}.
-            </p>
-            <button 
-              onClick={resetApp}
-              className="inline-flex items-center gap-2 px-6 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-full font-medium transition-colors shadow-sm"
-            >
-              <RefreshCw className="w-4 h-4" /> New Test
-            </button>
+              <button 
+                onClick={startTest}
+                className="w-full py-4 bg-gray-900 dark:bg-indigo-600 hover:bg-black dark:hover:bg-indigo-700 text-white text-lg font-bold rounded-2xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5 flex items-center justify-center gap-2"
+              >
+                Start Practice <ArrowRight className="w-5 h-5" />
+              </button>
+            </div>
           </div>
         </div>
       )}
 
-      {/* Question List */}
-      <main className="max-w-3xl mx-auto px-4 py-6 space-y-6">
-        {selectedQuestions.map((q, idx) => (
-          <div 
-            key={q.id} 
-            className={`bg-white rounded-xl shadow-sm border p-6 transition-all ${
-              appState === 'results' 
-                ? (userAnswers[q.id] === q.answer ? 'border-green-200' : 'border-red-200') 
-                : 'border-slate-200'
-            }`}
-          >
-            <div className="flex gap-4">
-              <div className="shrink-0">
-                <span className="flex items-center justify-center w-8 h-8 rounded-full bg-slate-100 text-slate-500 text-sm font-bold">
-                  {idx + 1}
-                </span>
-              </div>
-              <div className="flex-1">
-                <h3 className="text-lg font-medium text-gray-900 mb-4 leading-relaxed">
-                  {q.question}
-                </h3>
-                
-                <div className="space-y-2.5">
-                  {q.options.map((opt, optIdx) => (
-                    <button
-                      key={optIdx}
-                      disabled={appState === 'results'}
-                      onClick={() => handleAnswer(q.id, optIdx)}
-                      className={`w-full text-left px-4 py-3 rounded-lg border text-sm transition-all duration-200 ${getOptionClass(q, optIdx)}`}
-                    >
-                      <div className="flex items-start gap-3">
-                        <div className={`mt-0.5 w-4 h-4 rounded-full border flex items-center justify-center shrink-0 ${
-                          userAnswers[q.id] === optIdx 
-                            ? (appState === 'results' 
-                                ? (q.answer === optIdx ? 'border-green-500 bg-green-500' : 'border-red-500 bg-red-500')
-                                : 'border-blue-500 bg-blue-500')
-                            : (appState === 'results' && q.answer === optIdx ? 'border-green-500 bg-green-500' : 'border-gray-300')
+      {/* Test & Results Screen */}
+      {appState !== 'setup' && (
+        <div className="max-w-6xl mx-auto px-4 py-8">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            
+            {/* Left Column: Questions */}
+            <div className="lg:col-span-2 space-y-6">
+              {selectedQuestions.map((q, idx) => (
+                <div 
+                  key={q.id} 
+                  className={`bg-white dark:bg-gray-800 rounded-2xl shadow-sm border p-6 sm:p-8 transition-all ${
+                    appState === 'results' 
+                      ? (userAnswers[q.id] === q.answer ? 'border-emerald-200 dark:border-emerald-800 ring-1 ring-emerald-100 dark:ring-emerald-900' : 'border-rose-200 dark:border-rose-800 ring-1 ring-rose-100 dark:ring-rose-900') 
+                      : 'border-gray-200 dark:border-gray-700 hover:border-indigo-200 dark:hover:border-indigo-800'
+                  }`}
+                >
+                  <div className="flex gap-5">
+                    <div className="shrink-0">
+                      <span className={`flex items-center justify-center w-10 h-10 rounded-xl text-sm font-bold transition-colors ${
+                        appState === 'results'
+                          ? (userAnswers[q.id] === q.answer 
+                              ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-900 dark:text-emerald-300' 
+                              : 'bg-rose-100 text-rose-700 dark:bg-rose-900 dark:text-rose-300')
+                          : (userAnswers[q.id] !== undefined 
+                              ? 'bg-indigo-600 text-white shadow-indigo-200 shadow-lg' 
+                              : 'bg-gray-100 dark:bg-gray-700 text-gray-500 dark:text-gray-400')
+                      }`}>
+                        {idx + 1}
+                      </span>
+                    </div>
+                    <div className="flex-1">
+                      <h3 className="text-lg sm:text-xl font-medium text-gray-900 dark:text-gray-100 mb-6 leading-relaxed">
+                        {q.question}
+                      </h3>
+                      
+                      <div className="space-y-3">
+                        {q.options.map((opt, optIdx) => (
+                          <button
+                            key={optIdx}
+                            disabled={appState === 'results'}
+                            onClick={() => handleAnswer(q.id, optIdx)}
+                            className={`w-full text-left px-5 py-4 rounded-xl border text-[15px] transition-all duration-200 group ${getOptionClass(q, optIdx)}`}
+                          >
+                            <div className="flex items-start gap-3">
+                              <div className={`mt-0.5 w-5 h-5 rounded-full border flex items-center justify-center shrink-0 transition-colors ${
+                                userAnswers[q.id] === optIdx 
+                                  ? (appState === 'results' 
+                                      ? (q.answer === optIdx ? 'border-emerald-500 bg-emerald-500' : 'border-rose-500 bg-rose-500')
+                                      : 'border-indigo-500 bg-indigo-500')
+                                  : (appState === 'results' && q.answer === optIdx ? 'border-emerald-500 bg-emerald-500' : 'border-gray-300 dark:border-gray-600 group-hover:border-indigo-300')
+                              }`}>
+                                {(userAnswers[q.id] === optIdx || (appState === 'results' && q.answer === optIdx)) && (
+                                  <div className="w-2 h-2 bg-white rounded-full" />
+                                )}
+                              </div>
+                              <span className="leading-snug">{opt}</span>
+                            </div>
+                          </button>
+                        ))}
+                      </div>
+
+                      {/* Feedback Area */}
+                      {appState === 'results' && (
+                        <div className={`mt-6 p-4 rounded-xl flex items-start gap-3 ${
+                          userAnswers[q.id] === q.answer 
+                            ? 'bg-emerald-50 dark:bg-emerald-900/20 text-emerald-800 dark:text-emerald-200' 
+                            : 'bg-rose-50 dark:bg-rose-900/20 text-rose-800 dark:text-rose-200'
                         }`}>
-                          {(userAnswers[q.id] === optIdx || (appState === 'results' && q.answer === optIdx)) && (
-                            <div className="w-1.5 h-1.5 bg-white rounded-full" />
+                          {userAnswers[q.id] === q.answer ? (
+                            <>
+                              <Check className="w-5 h-5 mt-0.5 shrink-0" />
+                              <div>
+                                <p className="font-bold">Correct!</p>
+                                <p className="text-sm opacity-90 mt-1">You nailed this one.</p>
+                              </div>
+                            </>
+                          ) : (
+                            <>
+                              <X className="w-5 h-5 mt-0.5 shrink-0" />
+                              <div>
+                                <p className="font-bold">Not quite.</p>
+                                <p className="text-sm opacity-90 mt-1">
+                                  The correct answer is: <span className="font-bold underline decoration-rose-400/50">{q.options[q.answer]}</span>
+                                </p>
+                              </div>
+                            </>
                           )}
                         </div>
-                        <span>{opt}</span>
-                      </div>
-                    </button>
-                  ))}
+                      )}
+                    </div>
+                  </div>
                 </div>
+              ))}
 
-                {/* Results Feedback */}
-                {appState === 'results' && (
-                  <div className="mt-4 flex items-center gap-2 text-sm">
-                    {userAnswers[q.id] === q.answer ? (
-                      <span className="text-green-600 font-bold flex items-center gap-1">
-                        <Check className="w-4 h-4" /> Correct
-                      </span>
-                    ) : (
-                      <span className="text-red-600 font-bold flex items-center gap-1">
-                        <X className="w-4 h-4" /> Incorrect
-                      </span>
-                    )}
-                    {userAnswers[q.id] !== q.answer && (
-                      <span className="text-gray-500">
-                        (Correct answer: <span className="font-medium">{q.options[q.answer]}</span>)
-                      </span>
-                    )}
+              {/* Bottom Action Buttons (Mobile/Desktop) */}
+              <div className="py-8 flex flex-col items-center justify-center gap-4">
+                {appState === 'test' ? (
+                  <button
+                    onClick={finishTest}
+                    className="w-full sm:w-auto px-12 py-4 bg-gray-900 dark:bg-indigo-600 hover:bg-black dark:hover:bg-indigo-700 text-white text-lg font-bold rounded-2xl shadow-xl hover:shadow-2xl transition-all transform hover:-translate-y-1 flex items-center justify-center gap-2"
+                  >
+                    Submit & Finish Test <Check className="w-5 h-5" />
+                  </button>
+                ) : (
+                  <div className="text-center space-y-4 w-full">
+                    <p className="text-gray-500 dark:text-gray-400">Ready for another round?</p>
+                    <button
+                      onClick={resetApp}
+                      className="w-full sm:w-auto px-12 py-4 bg-indigo-600 hover:bg-indigo-700 text-white text-lg font-bold rounded-2xl shadow-xl hover:shadow-2xl transition-all transform hover:-translate-y-1 flex items-center justify-center gap-2"
+                    >
+                      Start New Test <RefreshCw className="w-5 h-5" />
+                    </button>
                   </div>
                 )}
               </div>
             </div>
-          </div>
-        ))}
-      </main>
 
-      {/* Floating Finish Button */}
-      {appState === 'test' && (
-        <div className="fixed bottom-6 left-0 right-0 p-4 flex justify-center pointer-events-none">
-          <button
-            onClick={finishTest}
-            className="pointer-events-auto shadow-lg bg-gray-900 hover:bg-black text-white px-8 py-3 rounded-full font-semibold transition-transform transform hover:scale-105 active:scale-95 flex items-center gap-2"
-          >
-            Finish Test <Check className="w-4 h-4" />
-          </button>
+            {/* Right Column: Sidebar */}
+            <div className="hidden lg:block lg:col-span-1">
+              <SidebarContent />
+            </div>
+
+          </div>
         </div>
       )}
     </div>
