@@ -1,0 +1,28 @@
+{
+  "title": "MacroStats Prep",
+  "subtitle": "Grab a coffee, get comfy, and let's ace this.",
+  "displayOrder": [
+    "statistica"
+  ],
+  "defaultSet": "statistica",
+  "links": {},
+  "sets": {
+    "statistica": {
+      "id": "statistica",
+      "displayName": "MacroStats Prep (statistică)",
+      "shortName": "MS",
+      "icon": "ph-chart-line-up",
+      "colorClass": "blue",
+      "dataFile": "sets/statistica.json",
+      "englishDataFile": "sets_en/statistica.json",
+      "chapters": null,
+      "presets": [
+        10,
+        20,
+        50,
+        "all"
+      ],
+      "defaultCount": 20
+    }
+  }
+}

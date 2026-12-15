@@ -1,0 +1,14 @@
+{
+  "title": "MacroStats Prep",
+  "subtitle": "Grab a coffee, get comfy, and let's ace this.",
+  "description": "Static multiple-choice practice site for macroeconomic statistics, demography, price indices and spatial analysis (GeoDa).",
+  "author": "FiredMosquito831",
+  "links": {
+    "github": "https://github.com/FiredMosquito831/proiect-statistica",
+    "website": "https://firedmosquito831.github.io/proiect-statistica/"
+  },
+  "branding": {
+    "primaryColor": "blue",
+    "logo": null
+  }
+}

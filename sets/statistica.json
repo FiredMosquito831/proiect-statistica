@@ -1,0 +1,3940 @@
+[
+  {
+    "id": "s1_1",
+    "question": "According to Tobler's First Law of Geography:",
+    "answers": [
+      {
+        "text": "Everything is related to everything else, but distant things are more related than near things",
+        "isCorrect": false
+      },
+      {
+        "text": "Everything is related to everything else, but near things are more related than distant things",
+        "isCorrect": true
+      },
+      {
+        "text": "Spatial autocorrelation is always negative in economic data",
+        "isCorrect": false
+      },
+      {
+        "text": "Geographic location has no impact on statistical variables",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s1_2",
+    "question": "Which spatial weights matrix definition considers neighbors to be those sharing a common border or a common vertex (corner)?",
+    "answers": [
+      {
+        "text": "Rook Contiguity",
+        "isCorrect": false
+      },
+      {
+        "text": "Bishop Contiguity",
+        "isCorrect": false
+      },
+      {
+        "text": "Queen Contiguity",
+        "isCorrect": true
+      },
+      {
+        "text": "Block Weights",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s1_3",
+    "question": "In GeoDa, which file extension contains the attribute data (the table with variable values)?",
+    "answers": [
+      {
+        "text": ".shp",
+        "isCorrect": false
+      },
+      {
+        "text": ".shx",
+        "isCorrect": false
+      },
+      {
+        "text": ".dbf",
+        "isCorrect": true
+      },
+      {
+        "text": ".gal",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s1_4",
+    "question": "A Global Moran’s I value of -0.8 suggests:",
+    "answers": [
+      {
+        "text": "Strong positive spatial autocorrelation (Clustering)",
+        "isCorrect": false
+      },
+      {
+        "text": "A random spatial distribution",
+        "isCorrect": false
+      },
+      {
+        "text": "Strong negative spatial autocorrelation (Dispersion/Checkerboard pattern)",
+        "isCorrect": true
+      },
+      {
+        "text": "No spatial dependence",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s1_5",
+    "question": "Which type of map in GeoDa divides the observations so that each class contains an equal number of spatial units?",
+    "answers": [
+      {
+        "text": "Equal Intervals Map",
+        "isCorrect": false
+      },
+      {
+        "text": "Quantile Map",
+        "isCorrect": true
+      },
+      {
+        "text": "Standard Deviation Map",
+        "isCorrect": false
+      },
+      {
+        "text": "Natural Breaks Map",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s1_6",
+    "question": "In a Box Map (Hinge=1.5), the 'Upper Outlier' category represents values:",
+    "answers": [
+      {
+        "text": "Greater than Q3 + 1.5 * IQR",
+        "isCorrect": true
+      },
+      {
+        "text": "Greater than the Mean + 2 Standard Deviations",
+        "isCorrect": false
+      },
+      {
+        "text": "Greater than the 99th percentile",
+        "isCorrect": false
+      },
+      {
+        "text": "Greater than the Median + 1.5 * IQR",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s1_7",
+    "question": "A 'High-Low' (HL) cluster in a Local Moran's I analysis indicates:",
+    "answers": [
+      {
+        "text": "A region with high values surrounded by neighbors with high values",
+        "isCorrect": false
+      },
+      {
+        "text": "A region with low values surrounded by neighbors with low values",
+        "isCorrect": false
+      },
+      {
+        "text": "A region with low values surrounded by neighbors with high values",
+        "isCorrect": false
+      },
+      {
+        "text": "A region with high values surrounded by neighbors with low values",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": "s1_8",
+    "question": "Which spatial weight matrix file extension is typically associated with distance-based weights in GeoDa?",
+    "answers": [
+      {
+        "text": ".gal",
+        "isCorrect": false
+      },
+      {
+        "text": ".gwt",
+        "isCorrect": true
+      },
+      {
+        "text": ".dbf",
+        "isCorrect": false
+      },
+      {
+        "text": ".prj",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s1_9",
+    "question": "When checking for spatial autocorrelation, if the p-value (pseudo p-value) is 0.35, you should:",
+    "answers": [
+      {
+        "text": "Reject the null hypothesis and conclude there is significant spatial autocorrelation",
+        "isCorrect": false
+      },
+      {
+        "text": "Accept the null hypothesis and conclude the distribution is likely random",
+        "isCorrect": true
+      },
+      {
+        "text": "Conclude there is strong positive autocorrelation",
+        "isCorrect": false
+      },
+      {
+        "text": "Change the number of permutations to 99",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s1_10",
+    "question": "In a Moran Scatterplot, the Upper-Right quadrant (Quadrant I) corresponds to:",
+    "answers": [
+      {
+        "text": "High values surrounded by Low values (HL)",
+        "isCorrect": false
+      },
+      {
+        "text": "Low values surrounded by High values (LH)",
+        "isCorrect": false
+      },
+      {
+        "text": "Low values surrounded by Low values (LL)",
+        "isCorrect": false
+      },
+      {
+        "text": "High values surrounded by High values (HH)",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": "s1_11",
+    "question": "How is the 'Natural Population Growth' calculated?",
+    "answers": [
+      {
+        "text": "Immigrants minus Emigrants",
+        "isCorrect": false
+      },
+      {
+        "text": "Live Births minus Deaths",
+        "isCorrect": true
+      },
+      {
+        "text": "(Births - Deaths) + (Immigrants - Emigrants)",
+        "isCorrect": false
+      },
+      {
+        "text": "Total Population at end of year minus Total Population at start of year",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s1_12",
+    "question": "Which NUTS level corresponds to the 'Development Regions' in Romania (e.g., North-East, West, Bucharest-Ilfov)?",
+    "answers": [
+      {
+        "text": "NUTS 1",
+        "isCorrect": false
+      },
+      {
+        "text": "NUTS 2",
+        "isCorrect": true
+      },
+      {
+        "text": "NUTS 3",
+        "isCorrect": false
+      },
+      {
+        "text": "LAU 1",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s1_13",
+    "question": "The 'Activity Rate' is calculated as:",
+    "answers": [
+      {
+        "text": "(Employed Population / Total Population) * 100",
+        "isCorrect": false
+      },
+      {
+        "text": "(Active Population / Working Age Population) * 100",
+        "isCorrect": true
+      },
+      {
+        "text": "(Unemployed Population / Active Population) * 100",
+        "isCorrect": false
+      },
+      {
+        "text": "(Employed Population / Active Population) * 100",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s1_14",
+    "question": "According to the ILO definition, a person is 'Unemployed' if they are:",
+    "answers": [
+      {
+        "text": "Without work, available for work, and actively seeking work",
+        "isCorrect": true
+      },
+      {
+        "text": "Without work and discouraged from finding work",
+        "isCorrect": false
+      },
+      {
+        "text": "Working part-time but looking for full-time work",
+        "isCorrect": false
+      },
+      {
+        "text": "Without work and registered at a university",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s1_15",
+    "question": "Which of the following categories is included in the 'Inactive Population'?",
+    "answers": [
+      {
+        "text": "Members of the armed forces",
+        "isCorrect": false
+      },
+      {
+        "text": "Self-employed persons",
+        "isCorrect": false
+      },
+      {
+        "text": "Full-time students and retirees",
+        "isCorrect": true
+      },
+      {
+        "text": "Unpaid family workers",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s1_16",
+    "question": "The 'Employment Rate' measures:",
+    "answers": [
+      {
+        "text": "The percentage of the active population that is employed",
+        "isCorrect": false
+      },
+      {
+        "text": "The percentage of the working-age population that is employed",
+        "isCorrect": true
+      },
+      {
+        "text": "The percentage of the total population that is employed",
+        "isCorrect": false
+      },
+      {
+        "text": "The ratio of employees to employers",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s1_17",
+    "question": "Net Migration is defined as:",
+    "answers": [
+      {
+        "text": "The number of people entering a country (Immigration)",
+        "isCorrect": false
+      },
+      {
+        "text": "The number of people leaving a country (Emigration)",
+        "isCorrect": false
+      },
+      {
+        "text": "The difference between Immigration and Emigration",
+        "isCorrect": true
+      },
+      {
+        "text": "The sum of Immigration and Emigration",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s1_18",
+    "question": "A population pyramid with a wide base and a narrow top indicates:",
+    "answers": [
+      {
+        "text": "An aging population",
+        "isCorrect": false
+      },
+      {
+        "text": "A stationary population",
+        "isCorrect": false
+      },
+      {
+        "text": "A young population with high birth rates and lower life expectancy",
+        "isCorrect": true
+      },
+      {
+        "text": "A population with high net migration",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s1_19",
+    "question": "'Crude Rates' in demography (e.g., Crude Birth Rate) are typically expressed per:",
+    "answers": [
+      {
+        "text": "100 inhabitants",
+        "isCorrect": false
+      },
+      {
+        "text": "1,000 inhabitants",
+        "isCorrect": true
+      },
+      {
+        "text": "10,000 inhabitants",
+        "isCorrect": false
+      },
+      {
+        "text": "1,000,000 inhabitants",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s1_20",
+    "question": "Who are 'Unpaid family workers'?",
+    "answers": [
+      {
+        "text": "People who do domestic work (housewives/househusbands)",
+        "isCorrect": false
+      },
+      {
+        "text": "People volunteering for NGOs",
+        "isCorrect": false
+      },
+      {
+        "text": "People working in a family business without a formal wage",
+        "isCorrect": true
+      },
+      {
+        "text": "People working in the black market",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s1_21",
+    "question": "Which approach calculates GDP as: Consumption + Investment + Government Spending + Net Exports?",
+    "answers": [
+      {
+        "text": "The Production (Output) Approach",
+        "isCorrect": false
+      },
+      {
+        "text": "The Income Approach",
+        "isCorrect": false
+      },
+      {
+        "text": "The Expenditure Approach",
+        "isCorrect": true
+      },
+      {
+        "text": "The Value Added Approach",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s1_22",
+    "question": "The difference between Nominal GDP and Real GDP is that:",
+    "answers": [
+      {
+        "text": "Nominal GDP includes taxes, Real GDP does not",
+        "isCorrect": false
+      },
+      {
+        "text": "Nominal GDP is measured in current prices, Real GDP is measured in constant prices (adjusted for inflation)",
+        "isCorrect": true
+      },
+      {
+        "text": "Real GDP includes the black market, Nominal GDP does not",
+        "isCorrect": false
+      },
+      {
+        "text": "Nominal GDP excludes exports",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s1_23",
+    "question": "Gross Value Added (GVA) is calculated as:",
+    "answers": [
+      {
+        "text": "Total Output + Intermediate Consumption",
+        "isCorrect": false
+      },
+      {
+        "text": "Total Output - Intermediate Consumption",
+        "isCorrect": true
+      },
+      {
+        "text": "Compensation of Employees + Taxes",
+        "isCorrect": false
+      },
+      {
+        "text": "GDP + Subsidies",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s1_24",
+    "question": "The 'GDP Deflator' is used to:",
+    "answers": [
+      {
+        "text": "Measure the unemployment rate",
+        "isCorrect": false
+      },
+      {
+        "text": "Calculate the trade balance",
+        "isCorrect": false
+      },
+      {
+        "text": "Convert Nominal GDP into Real GDP (measure price changes)",
+        "isCorrect": true
+      },
+      {
+        "text": "Measure the inequality of income distribution",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s1_25",
+    "question": "Which price index uses the quantities of the base period (q0) as weights?",
+    "answers": [
+      {
+        "text": "Paasche Index",
+        "isCorrect": false
+      },
+      {
+        "text": "Laspeyres Index",
+        "isCorrect": true
+      },
+      {
+        "text": "Fisher Index",
+        "isCorrect": false
+      },
+      {
+        "text": "Simple Aggregate Index",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s1_26",
+    "question": "Inflation is defined as:",
+    "answers": [
+      {
+        "text": "A sustained increase in the general price level of goods and services",
+        "isCorrect": true
+      },
+      {
+        "text": "A decrease in the general price level",
+        "isCorrect": false
+      },
+      {
+        "text": "A decrease in the unemployment rate",
+        "isCorrect": false
+      },
+      {
+        "text": "An increase in the purchasing power of money",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s1_27",
+    "question": "Purchasing Power Parity (PPP) is useful for:",
+    "answers": [
+      {
+        "text": "Calculating the exact inflation rate of a single country",
+        "isCorrect": false
+      },
+      {
+        "text": "Comparing the economic output of countries with different price levels",
+        "isCorrect": true
+      },
+      {
+        "text": "Determining the stock market value of companies",
+        "isCorrect": false
+      },
+      {
+        "text": "Calculating the nominal exchange rate",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s1_28",
+    "question": "In the Income Approach, GDP is the sum of:",
+    "answers": [
+      {
+        "text": "C + I + G + NX",
+        "isCorrect": false
+      },
+      {
+        "text": "Output - Intermediate Consumption",
+        "isCorrect": false
+      },
+      {
+        "text": "Compensation of employees + Gross Operating Surplus + Mixed Income + Taxes on production - Subsidies",
+        "isCorrect": true
+      },
+      {
+        "text": "Wages + Rent + Interest",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s1_29",
+    "question": "Which NUTS level corresponds to 'Macroregions' (e.g., RO1, RO2 in Romania)?",
+    "answers": [
+      {
+        "text": "NUTS 1",
+        "isCorrect": true
+      },
+      {
+        "text": "NUTS 2",
+        "isCorrect": false
+      },
+      {
+        "text": "NUTS 3",
+        "isCorrect": false
+      },
+      {
+        "text": "NUTS 0",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s1_30",
+    "question": "What does a 'Fisher' price index represent?",
+    "answers": [
+      {
+        "text": "The sum of Laspeyres and Paasche indices",
+        "isCorrect": false
+      },
+      {
+        "text": "The arithmetic mean of Laspeyres and Paasche indices",
+        "isCorrect": false
+      },
+      {
+        "text": "The geometric mean of Laspeyres and Paasche indices",
+        "isCorrect": true
+      },
+      {
+        "text": "The difference between Laspeyres and Paasche indices",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_1",
+    "question": "What does the .shx file extension represent in a shapefile set used in GeoDa?",
+    "answers": [
+      {
+        "text": "The attribute table containing data",
+        "isCorrect": false
+      },
+      {
+        "text": "The projection information",
+        "isCorrect": false
+      },
+      {
+        "text": "The index of the spatial geometry that links the attributes to the shapes",
+        "isCorrect": true
+      },
+      {
+        "text": "The actual coordinates of the polygon boundaries",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_2",
+    "question": "If you want to analyze spatial autocorrelation for a variable and its neighbors' average for a different variable, which method should you use?",
+    "answers": [
+      {
+        "text": "Univariate Global Moran's I",
+        "isCorrect": false
+      },
+      {
+        "text": "Bivariate Global Moran's I",
+        "isCorrect": true
+      },
+      {
+        "text": "Differential Local Moran's I",
+        "isCorrect": false
+      },
+      {
+        "text": "Standard Deviation Map",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_3",
+    "question": "In a Box Map with a Hinge = 3.0, the 'Lower Outlier' category includes values that are:",
+    "answers": [
+      {
+        "text": "Lower than Q1 - 1.5 * IQR",
+        "isCorrect": false
+      },
+      {
+        "text": "Lower than Q1 - 3.0 * IQR",
+        "isCorrect": true
+      },
+      {
+        "text": "Lower than the mean - 3 standard deviations",
+        "isCorrect": false
+      },
+      {
+        "text": "Lower than the 1st percentile",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_4",
+    "question": "What is the purpose of the 'Randomization' (permutations) process when calculating Moran’s I?",
+    "answers": [
+      {
+        "text": "To randomly assign neighbors to regions",
+        "isCorrect": false
+      },
+      {
+        "text": "To test the statistical significance of the Moran's I value by generating a reference distribution",
+        "isCorrect": true
+      },
+      {
+        "text": "To smooth the data and remove outliers",
+        "isCorrect": false
+      },
+      {
+        "text": "To convert the spatial weights matrix from Rook to Queen",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_5",
+    "question": "Which map type is most useful for identifying 'extreme values' based on percentiles (e.g., the top 1% and bottom 1%)?",
+    "answers": [
+      {
+        "text": "Quantile Map",
+        "isCorrect": false
+      },
+      {
+        "text": "Percentile Map",
+        "isCorrect": true
+      },
+      {
+        "text": "Equal Intervals Map",
+        "isCorrect": false
+      },
+      {
+        "text": "Unique Values Map",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_6",
+    "question": "In the context of spatial weights, if region A is a neighbor of region B, and region B is a neighbor of region A, the matrix is said to be:",
+    "answers": [
+      {
+        "text": "Standardized",
+        "isCorrect": false
+      },
+      {
+        "text": "Symmetric",
+        "isCorrect": true
+      },
+      {
+        "text": "Row-standardized",
+        "isCorrect": false
+      },
+      {
+        "text": "Asymmetric",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_7",
+    "question": "Which of the following is NOT a valid type of spatial weight matrix in GeoDa?",
+    "answers": [
+      {
+        "text": "Rook Contiguity",
+        "isCorrect": false
+      },
+      {
+        "text": "Queen Contiguity",
+        "isCorrect": false
+      },
+      {
+        "text": "Time-Distance Weight",
+        "isCorrect": true
+      },
+      {
+        "text": "k-Nearest Neighbors",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_8",
+    "question": "If a region has a 'Not Significant' result in a Local Moran's I Cluster Map, it means:",
+    "answers": [
+      {
+        "text": "The region has no data",
+        "isCorrect": false
+      },
+      {
+        "text": "The region has no neighbors",
+        "isCorrect": false
+      },
+      {
+        "text": "The local spatial autocorrelation is not statistically different from a random distribution (p-value > 0.05)",
+        "isCorrect": true
+      },
+      {
+        "text": "The region has a value equal to zero",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_9",
+    "question": "What is the 'Spatial Lag' of a variable?",
+    "answers": [
+      {
+        "text": "The value of the variable in the previous time period",
+        "isCorrect": false
+      },
+      {
+        "text": "The weighted average of the values of the variable in the neighboring locations",
+        "isCorrect": true
+      },
+      {
+        "text": "The difference between the maximum and minimum values in the neighborhood",
+        "isCorrect": false
+      },
+      {
+        "text": "The standard deviation of the variable across all regions",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_10",
+    "question": "In a Connectivity Map (Histogram), what does the histogram display?",
+    "answers": [
+      {
+        "text": "The distribution of the variable values (e.g., GDP)",
+        "isCorrect": false
+      },
+      {
+        "text": "The distribution of the number of neighbors for each observation",
+        "isCorrect": true
+      },
+      {
+        "text": "The distribution of the distances between centroids",
+        "isCorrect": false
+      },
+      {
+        "text": "The distribution of the Moran's I values",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_11",
+    "question": "When saving a spatial weights matrix in GeoDa, which file format preserves the neighbor structure for future use?",
+    "answers": [
+      {
+        "text": ".csv",
+        "isCorrect": false
+      },
+      {
+        "text": ".gal or .gwt",
+        "isCorrect": true
+      },
+      {
+        "text": ".shp",
+        "isCorrect": false
+      },
+      {
+        "text": ".xls",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_12",
+    "question": "A 'Low-High' (LH) spatial outlier implies:",
+    "answers": [
+      {
+        "text": "The region is rich, but its neighbors are poor",
+        "isCorrect": false
+      },
+      {
+        "text": "The region is poor, and its neighbors are also poor",
+        "isCorrect": false
+      },
+      {
+        "text": "The region has a low value, while its neighbors have high values",
+        "isCorrect": true
+      },
+      {
+        "text": "The region has a high value, and its neighbors have high values",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_13",
+    "question": "Tobler's First Law of Geography implies that spatial dependence:",
+    "answers": [
+      {
+        "text": "Decreases as distance increases",
+        "isCorrect": true
+      },
+      {
+        "text": "Increases as distance increases",
+        "isCorrect": false
+      },
+      {
+        "text": "Is constant regardless of distance",
+        "isCorrect": false
+      },
+      {
+        "text": "Only exists at the NUTS 1 level",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_14",
+    "question": "Which classification method is best for comparing values relative to the average (mean)?",
+    "answers": [
+      {
+        "text": "Quantile Map",
+        "isCorrect": false
+      },
+      {
+        "text": "Box Map",
+        "isCorrect": false
+      },
+      {
+        "text": "Standard Deviation Map",
+        "isCorrect": true
+      },
+      {
+        "text": "Natural Breaks Map",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_15",
+    "question": "In a Quantile Map with 4 classes (Quartile Map), what percentage of observations falls into each class?",
+    "answers": [
+      {
+        "text": "10%",
+        "isCorrect": false
+      },
+      {
+        "text": "20%",
+        "isCorrect": false
+      },
+      {
+        "text": "25%",
+        "isCorrect": true
+      },
+      {
+        "text": "50%",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_16",
+    "question": "The 'Resident Population' definition usually requires a presence in the country for at least:",
+    "answers": [
+      {
+        "text": "3 months",
+        "isCorrect": false
+      },
+      {
+        "text": "6 months",
+        "isCorrect": false
+      },
+      {
+        "text": "12 months",
+        "isCorrect": true
+      },
+      {
+        "text": "5 years",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_17",
+    "question": "Which of the following is NOT considered a demographic event affecting natural growth?",
+    "answers": [
+      {
+        "text": "Live birth",
+        "isCorrect": false
+      },
+      {
+        "text": "Death",
+        "isCorrect": false
+      },
+      {
+        "text": "Marriage",
+        "isCorrect": false
+      },
+      {
+        "text": "Emigration",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": "s2_18",
+    "question": "The 'Crude Marriage Rate' is calculated as:",
+    "answers": [
+      {
+        "text": "Total Marriages / Total Population * 1000",
+        "isCorrect": true
+      },
+      {
+        "text": "Total Marriages / Adult Population * 1000",
+        "isCorrect": false
+      },
+      {
+        "text": "Total Marriages / Number of Divorces * 100",
+        "isCorrect": false
+      },
+      {
+        "text": "Total Marriages / Unmarried Population * 1000",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_19",
+    "question": "A 'Stationary Population' (zero natural growth) occurs when:",
+    "answers": [
+      {
+        "text": "Net Migration is zero",
+        "isCorrect": false
+      },
+      {
+        "text": "Births plus Immigrants equal Deaths plus Emigrants",
+        "isCorrect": false
+      },
+      {
+        "text": "The number of live births equals the number of deaths",
+        "isCorrect": true
+      },
+      {
+        "text": "The fertility rate is exactly 2.1",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_20",
+    "question": "Which indicator measures the 'intensity' of births within a population?",
+    "answers": [
+      {
+        "text": "Crude Death Rate",
+        "isCorrect": false
+      },
+      {
+        "text": "Crude Birth Rate",
+        "isCorrect": true
+      },
+      {
+        "text": "Infant Mortality Rate",
+        "isCorrect": false
+      },
+      {
+        "text": "Net Migration Rate",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_21",
+    "question": "'Labour Resources' are typically calculated as:",
+    "answers": [
+      {
+        "text": "Working Age Population - Inactive Population",
+        "isCorrect": false
+      },
+      {
+        "text": "Working Age Population + Working Population outside working age - Inactive Working Age Population",
+        "isCorrect": true
+      },
+      {
+        "text": "Employed + Unemployed",
+        "isCorrect": false
+      },
+      {
+        "text": "Total Population - Pensioners",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_22",
+    "question": "Which NUTS level corresponds to 'Basic regions for the application of regional policies' (e.g., South-Muntenia in Romania)?",
+    "answers": [
+      {
+        "text": "NUTS 1",
+        "isCorrect": false
+      },
+      {
+        "text": "NUTS 2",
+        "isCorrect": true
+      },
+      {
+        "text": "NUTS 3",
+        "isCorrect": false
+      },
+      {
+        "text": "LAU 2",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_23",
+    "question": "The 'Employment Status' that refers to a person working in their own enterprise with employees is:",
+    "answers": [
+      {
+        "text": "Employee",
+        "isCorrect": false
+      },
+      {
+        "text": "Employer (Owner)",
+        "isCorrect": true
+      },
+      {
+        "text": "Self-employed (Own-account worker)",
+        "isCorrect": false
+      },
+      {
+        "text": "Unpaid family worker",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_24",
+    "question": "In the context of the Labour Force Balance, 'Civil Employment' excludes:",
+    "answers": [
+      {
+        "text": "Self-employed persons",
+        "isCorrect": false
+      },
+      {
+        "text": "Members of the armed forces",
+        "isCorrect": true
+      },
+      {
+        "text": "Public sector employees",
+        "isCorrect": false
+      },
+      {
+        "text": "Part-time workers",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_25",
+    "question": "A 'Pro-natalist' population policy aims to:",
+    "answers": [
+      {
+        "text": "Reduce the number of immigrants",
+        "isCorrect": false
+      },
+      {
+        "text": "Encourage higher birth rates",
+        "isCorrect": true
+      },
+      {
+        "text": "Increase the retirement age",
+        "isCorrect": false
+      },
+      {
+        "text": "Reduce the mortality rate",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_26",
+    "question": "The 'Dependency Ratio' usually compares:",
+    "answers": [
+      {
+        "text": "The number of unemployed to the employed",
+        "isCorrect": false
+      },
+      {
+        "text": "The dependent population (young <15 and elderly >64) to the working-age population (15-64)",
+        "isCorrect": true
+      },
+      {
+        "text": "The number of pensioners to the number of children",
+        "isCorrect": false
+      },
+      {
+        "text": "The inactive population to the active population",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_27",
+    "question": "Which age group is typically defined as 'Youth' for specific unemployment statistics (Youth Unemployment Rate)?",
+    "answers": [
+      {
+        "text": "15-24 years",
+        "isCorrect": true
+      },
+      {
+        "text": "18-30 years",
+        "isCorrect": false
+      },
+      {
+        "text": "20-29 years",
+        "isCorrect": false
+      },
+      {
+        "text": "Under 18 years",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_28",
+    "question": "Net Migration is negative when:",
+    "answers": [
+      {
+        "text": "Immigration > Emigration",
+        "isCorrect": false
+      },
+      {
+        "text": "Emigration > Immigration",
+        "isCorrect": true
+      },
+      {
+        "text": "Births > Deaths",
+        "isCorrect": false
+      },
+      {
+        "text": "Deaths > Births",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_29",
+    "question": "What is a 'Territorial Enclave' in macroeconomic statistics?",
+    "answers": [
+      {
+        "text": "A region completely surrounded by water",
+        "isCorrect": false
+      },
+      {
+        "text": "An embassy or military base located in another country's territory",
+        "isCorrect": true
+      },
+      {
+        "text": "A free trade zone within a country",
+        "isCorrect": false
+      },
+      {
+        "text": "A NUTS 3 region with high autonomy",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_30",
+    "question": "The 'Inactive Rate' is calculated as:",
+    "answers": [
+      {
+        "text": "(Inactive Population / Total Population) * 100",
+        "isCorrect": false
+      },
+      {
+        "text": "(Inactive Population / Working Age Population) * 100",
+        "isCorrect": true
+      },
+      {
+        "text": "(Unemployed / Active Population) * 100",
+        "isCorrect": false
+      },
+      {
+        "text": "(Pensioners / Total Population) * 100",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_31",
+    "question": "Which GDP calculation method involves summing 'Gross Value Added' (GVA) + Taxes - Subsidies?",
+    "answers": [
+      {
+        "text": "Income Approach",
+        "isCorrect": false
+      },
+      {
+        "text": "Expenditure Approach",
+        "isCorrect": false
+      },
+      {
+        "text": "Production (Output) Approach",
+        "isCorrect": true
+      },
+      {
+        "text": "Cost Approach",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_32",
+    "question": "'Gross Fixed Capital Formation' (GFCF) is another term for:",
+    "answers": [
+      {
+        "text": "Government Spending",
+        "isCorrect": false
+      },
+      {
+        "text": "Investment",
+        "isCorrect": true
+      },
+      {
+        "text": "Savings",
+        "isCorrect": false
+      },
+      {
+        "text": "Depreciation",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_33",
+    "question": "Which of the following is considered an 'intermediate consumption' and excluded from GDP to avoid double counting?",
+    "answers": [
+      {
+        "text": "A consumer buying a car",
+        "isCorrect": false
+      },
+      {
+        "text": "A bakery buying flour to make bread",
+        "isCorrect": true
+      },
+      {
+        "text": "The government buying military equipment",
+        "isCorrect": false
+      },
+      {
+        "text": "A company buying a new machine for its factory",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_34",
+    "question": "The 'GDP Deflator' is calculated as:",
+    "answers": [
+      {
+        "text": "(Nominal GDP / Real GDP) * 100",
+        "isCorrect": true
+      },
+      {
+        "text": "(Real GDP / Nominal GDP) * 100",
+        "isCorrect": false
+      },
+      {
+        "text": "(CPI / PPI) * 100",
+        "isCorrect": false
+      },
+      {
+        "text": "(Nominal GDP - Real GDP) / 100",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_35",
+    "question": "Which price index tends to overstate inflation because it uses a fixed basket of goods (base weights)?",
+    "answers": [
+      {
+        "text": "Paasche Index",
+        "isCorrect": false
+      },
+      {
+        "text": "Laspeyres Index",
+        "isCorrect": true
+      },
+      {
+        "text": "Fisher Index",
+        "isCorrect": false
+      },
+      {
+        "text": "GDP Deflator",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_36",
+    "question": "'Hyperinflation' is typically defined as:",
+    "answers": [
+      {
+        "text": "Inflation exceeding 2% per year",
+        "isCorrect": false
+      },
+      {
+        "text": "Inflation exceeding 10% per year",
+        "isCorrect": false
+      },
+      {
+        "text": "Extremely rapid and out-of-control inflation (e.g., >50% per month)",
+        "isCorrect": true
+      },
+      {
+        "text": "A decrease in the general price level",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_37",
+    "question": "Purchasing Power Standards (PPS) are an artificial currency unit used by:",
+    "answers": [
+      {
+        "text": "The World Bank",
+        "isCorrect": false
+      },
+      {
+        "text": "The IMF",
+        "isCorrect": false
+      },
+      {
+        "text": "Eurostat (European Union)",
+        "isCorrect": true
+      },
+      {
+        "text": "The United Nations",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_38",
+    "question": "If the Nominal GDP increases by 5% and the Inflation Rate is 5%, what happens to the Real GDP?",
+    "answers": [
+      {
+        "text": "It increases by 5%",
+        "isCorrect": false
+      },
+      {
+        "text": "It increases by 10%",
+        "isCorrect": false
+      },
+      {
+        "text": "It remains approximately constant (0% growth)",
+        "isCorrect": true
+      },
+      {
+        "text": "It decreases by 5%",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_39",
+    "question": "Which component is the largest part of GDP in most modern economies?",
+    "answers": [
+      {
+        "text": "Investment (I)",
+        "isCorrect": false
+      },
+      {
+        "text": "Government Spending (G)",
+        "isCorrect": false
+      },
+      {
+        "text": "Private Consumption (C)",
+        "isCorrect": true
+      },
+      {
+        "text": "Net Exports (NX)",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_40",
+    "question": "The 'Chain Method' for calculating indices compares the current period (t) to:",
+    "answers": [
+      {
+        "text": "A fixed base period (0)",
+        "isCorrect": false
+      },
+      {
+        "text": "The previous period (t-1)",
+        "isCorrect": true
+      },
+      {
+        "text": "The average of all periods",
+        "isCorrect": false
+      },
+      {
+        "text": "The next period (t+1)",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_41",
+    "question": "Real GDP is expressed in:",
+    "answers": [
+      {
+        "text": "Current prices",
+        "isCorrect": false
+      },
+      {
+        "text": "Constant prices (base year prices)",
+        "isCorrect": true
+      },
+      {
+        "text": "Foreign currency",
+        "isCorrect": false
+      },
+      {
+        "text": "Future prices",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_42",
+    "question": "The 'Gross Operating Surplus' is a component of GDP in the:",
+    "answers": [
+      {
+        "text": "Expenditure Approach",
+        "isCorrect": false
+      },
+      {
+        "text": "Income Approach",
+        "isCorrect": true
+      },
+      {
+        "text": "Production Approach",
+        "isCorrect": false
+      },
+      {
+        "text": "Balance of Payments",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_43",
+    "question": "'Deflation' occurs when:",
+    "answers": [
+      {
+        "text": "The inflation rate is positive but decreasing (e.g., from 5% to 2%)",
+        "isCorrect": false
+      },
+      {
+        "text": "The inflation rate is zero",
+        "isCorrect": false
+      },
+      {
+        "text": "The inflation rate is negative (prices are falling)",
+        "isCorrect": true
+      },
+      {
+        "text": "The GDP growth rate is negative",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_44",
+    "question": "The Fisher Price Index is considered 'ideal' because:",
+    "answers": [
+      {
+        "text": "It is easier to calculate than Laspeyres",
+        "isCorrect": false
+      },
+      {
+        "text": "It balances the biases of the Laspeyres and Paasche indices (geometric mean)",
+        "isCorrect": true
+      },
+      {
+        "text": "It only uses current quantities",
+        "isCorrect": false
+      },
+      {
+        "text": "It does not require price data",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_45",
+    "question": "If the 'Terms of Trade' (Export Prices / Import Prices) improve, it means:",
+    "answers": [
+      {
+        "text": "A country gets fewer imports for the same amount of exports",
+        "isCorrect": false
+      },
+      {
+        "text": "A country gets more imports for the same amount of exports",
+        "isCorrect": true
+      },
+      {
+        "text": "The trade balance must be negative",
+        "isCorrect": false
+      },
+      {
+        "text": "The currency has depreciated",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_46",
+    "question": "Which of the following is a 'stock' variable?",
+    "answers": [
+      {
+        "text": "GDP",
+        "isCorrect": false
+      },
+      {
+        "text": "Inflation rate",
+        "isCorrect": false
+      },
+      {
+        "text": "National Wealth",
+        "isCorrect": true
+      },
+      {
+        "text": "Annual Savings",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_47",
+    "question": "'Taxes on products' (like VAT) are added to GVA to calculate GDP in the Production approach because:",
+    "answers": [
+      {
+        "text": "They represent government production",
+        "isCorrect": false
+      },
+      {
+        "text": "GDP is measured at market prices, while GVA is often at basic prices",
+        "isCorrect": true
+      },
+      {
+        "text": "They are subsidies",
+        "isCorrect": false
+      },
+      {
+        "text": "They represent the income of the black market",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_48",
+    "question": "An 'Individual Volume Index' (iq) is calculated as:",
+    "answers": [
+      {
+        "text": "p1 / p0",
+        "isCorrect": false
+      },
+      {
+        "text": "q1 / q0",
+        "isCorrect": true
+      },
+      {
+        "text": "v1 / v0",
+        "isCorrect": false
+      },
+      {
+        "text": "(q1 - q0) / q0",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_49",
+    "question": "If the Consumer Price Index (CPI) is 120 (base = 100), the purchasing power of the currency has:",
+    "answers": [
+      {
+        "text": "Increased",
+        "isCorrect": false
+      },
+      {
+        "text": "Decreased",
+        "isCorrect": true
+      },
+      {
+        "text": "Stayed the same",
+        "isCorrect": false
+      },
+      {
+        "text": "Doubled",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s2_50",
+    "question": "'Subsistence production' (producing for own consumption) is:",
+    "answers": [
+      {
+        "text": "Fully excluded from GDP",
+        "isCorrect": false
+      },
+      {
+        "text": "Included in GDP as part of household production estimates",
+        "isCorrect": true
+      },
+      {
+        "text": "Only included if sold on the market",
+        "isCorrect": false
+      },
+      {
+        "text": "Considered part of the black market",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_51",
+    "question": "When merging a new dataset (e.g., from Excel) into an existing shapefile in GeoDa, what is the critical requirement for the 'Key' variable?",
+    "answers": [
+      {
+        "text": "It must be a numeric variable",
+        "isCorrect": false
+      },
+      {
+        "text": "It must have the exact same name in both files",
+        "isCorrect": false
+      },
+      {
+        "text": "It must contain unique, identical values in both files to match the records",
+        "isCorrect": true
+      },
+      {
+        "text": "It must be the first column in both tables",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_52",
+    "question": "What does the 'Calculator' function in the GeoDa Table menu allow you to do?",
+    "answers": [
+      {
+        "text": "Calculate the Global Moran’s I",
+        "isCorrect": false
+      },
+      {
+        "text": "Create new variables based on existing ones (e.g., calculating density = population/area)",
+        "isCorrect": true
+      },
+      {
+        "text": "Calculate the distance between centroids",
+        "isCorrect": false
+      },
+      {
+        "text": "Perform a regression analysis",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_53",
+    "question": "If you want to focus your analysis only on a specific subset of regions (e.g., remove islands), which sequence of steps is correct in GeoDa?",
+    "answers": [
+      {
+        "text": "Select regions on map > Table > Delete",
+        "isCorrect": false
+      },
+      {
+        "text": "Select regions > File > Save Project",
+        "isCorrect": false
+      },
+      {
+        "text": "Select regions > Table > Selection Tool > Invert Selection > File > Save Selected As",
+        "isCorrect": true
+      },
+      {
+        "text": "You cannot remove regions in GeoDa",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_54",
+    "question": "In a 'Connectivity Map' (obtained from the Weights Manager), what does the map display when you click on a specific region?",
+    "answers": [
+      {
+        "text": "The value of the variable for that region",
+        "isCorrect": false
+      },
+      {
+        "text": "The region itself and all its defined neighbors highlighted",
+        "isCorrect": true
+      },
+      {
+        "text": "The distance to the nearest neighbor",
+        "isCorrect": false
+      },
+      {
+        "text": "The local cluster type (High-High, Low-Low, etc.)",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_55",
+    "question": "Which file type is created when you save a spatial weights matrix based on 'Contiguity' (Rook/Queen) in GeoDa?",
+    "answers": [
+      {
+        "text": ".shp",
+        "isCorrect": false
+      },
+      {
+        "text": ".gal",
+        "isCorrect": true
+      },
+      {
+        "text": ".gwt",
+        "isCorrect": false
+      },
+      {
+        "text": ".dbf",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_56",
+    "question": "Which file type is created when you save a spatial weights matrix based on 'Distance' in GeoDa?",
+    "answers": [
+      {
+        "text": ".shp",
+        "isCorrect": false
+      },
+      {
+        "text": ".gal",
+        "isCorrect": false
+      },
+      {
+        "text": ".gwt",
+        "isCorrect": true
+      },
+      {
+        "text": ".xml",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_57",
+    "question": "When creating a distance-based weights matrix for European countries, why might you see a warning about 'unknown projection information'?",
+    "answers": [
+      {
+        "text": "Because the data is corrupted",
+        "isCorrect": false
+      },
+      {
+        "text": "Because the distance calculation on a sphere (earth) requires a projected coordinate system for accuracy",
+        "isCorrect": true
+      },
+      {
+        "text": "Because GeoDa only works with US data",
+        "isCorrect": false
+      },
+      {
+        "text": "Because you selected the wrong variable ID",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_58",
+    "question": "In the 'Variable Settings' dialog in GeoDa, if a numeric variable (like GDP) is imported as 'string' (text), what must you do?",
+    "answers": [
+      {
+        "text": "It will work automatically",
+        "isCorrect": false
+      },
+      {
+        "text": "Delete the variable and re-import",
+        "isCorrect": false
+      },
+      {
+        "text": "Change the data type from 'string' to 'integer' or 'real' in the properties menu",
+        "isCorrect": true
+      },
+      {
+        "text": "Rename the variable",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_59",
+    "question": "What is the purpose of 'Row Standardization' in a spatial weights matrix?",
+    "answers": [
+      {
+        "text": "To ensure all weights sum to 1 for each location (creating a weighted average)",
+        "isCorrect": true
+      },
+      {
+        "text": "To make the matrix symmetric",
+        "isCorrect": false
+      },
+      {
+        "text": "To convert distance weights to contiguity weights",
+        "isCorrect": false
+      },
+      {
+        "text": "To remove isolates from the analysis",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_60",
+    "question": "In a 'Map Movie' in GeoDa, the animation allows you to visualize:",
+    "answers": [
+      {
+        "text": "The change in spatial neighbors over time",
+        "isCorrect": false
+      },
+      {
+        "text": "The spatial distribution of a variable changing over sequential time periods (e.g., years)",
+        "isCorrect": true
+      },
+      {
+        "text": "A 3D rotation of the map",
+        "isCorrect": false
+      },
+      {
+        "text": "The regression line moving",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_61",
+    "question": "Which option in GeoDa allows you to view multiple maps for different time periods or variables side-by-side?",
+    "answers": [
+      {
+        "text": "Map Movie",
+        "isCorrect": false
+      },
+      {
+        "text": "Conditional Map",
+        "isCorrect": true
+      },
+      {
+        "text": "Cartogram",
+        "isCorrect": false
+      },
+      {
+        "text": "Standard Deviation Map",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_62",
+    "question": "If you perform a 'Permutation Test' (Randomization) for Moran’s I and get a pseudo p-value of 0.001, this means:",
+    "answers": [
+      {
+        "text": "The pattern is perfectly random",
+        "isCorrect": false
+      },
+      {
+        "text": "The result is highly significant; there is a 0.1% chance of obtaining this result by randomness",
+        "isCorrect": true
+      },
+      {
+        "text": "The Moran's I value is 0.001",
+        "isCorrect": false
+      },
+      {
+        "text": "You used only 99 permutations",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_63",
+    "question": "A 'Cartogram' in GeoDa distorts the shape of the regions based on:",
+    "answers": [
+      {
+        "text": "Their geographical area",
+        "isCorrect": false
+      },
+      {
+        "text": "The value of a selected variable (e.g., regions with higher GDP appear larger)",
+        "isCorrect": true
+      },
+      {
+        "text": "The number of neighbors",
+        "isCorrect": false
+      },
+      {
+        "text": "The distance from the capital city",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_64",
+    "question": "When using 'K-Nearest Neighbors' to define weights, what does 'K' represent?",
+    "answers": [
+      {
+        "text": "The distance threshold in kilometers",
+        "isCorrect": false
+      },
+      {
+        "text": "The exact number of neighbors assigned to each region (e.g., the 4 closest)",
+        "isCorrect": true
+      },
+      {
+        "text": "The minimum number of border points shared",
+        "isCorrect": false
+      },
+      {
+        "text": "The kernel bandwidth",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_65",
+    "question": "Which graph in GeoDa displays the distribution of values for a single variable?",
+    "answers": [
+      {
+        "text": "Scatterplot",
+        "isCorrect": false
+      },
+      {
+        "text": "Histogram",
+        "isCorrect": true
+      },
+      {
+        "text": "Box Plot",
+        "isCorrect": false
+      },
+      {
+        "text": "Parallel Coordinate Plot",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_66",
+    "question": "In the calculation of GDP by the Income Approach, 'Mixed Income' refers to:",
+    "answers": [
+      {
+        "text": "The income of corporations",
+        "isCorrect": false
+      },
+      {
+        "text": "The income of the government",
+        "isCorrect": false
+      },
+      {
+        "text": "The income of self-employed persons/unincorporated enterprises (combining labor and capital return)",
+        "isCorrect": true
+      },
+      {
+        "text": "The income from foreign investments",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_67",
+    "question": "The 'Terms of Trade' index represents:",
+    "answers": [
+      {
+        "text": "The ratio of Export Prices to Import Prices",
+        "isCorrect": true
+      },
+      {
+        "text": "The ratio of Exports to GDP",
+        "isCorrect": false
+      },
+      {
+        "text": "The balance of trade (Exports - Imports)",
+        "isCorrect": false
+      },
+      {
+        "text": "The exchange rate between two currencies",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_68",
+    "question": "If Nominal GDP grows by 10% and Real GDP grows by 3%, the approximate Inflation Rate (GDP Deflator change) is:",
+    "answers": [
+      {
+        "text": "13%",
+        "isCorrect": false
+      },
+      {
+        "text": "30%",
+        "isCorrect": false
+      },
+      {
+        "text": "7% (10% - 3%)",
+        "isCorrect": true
+      },
+      {
+        "text": "-7%",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_69",
+    "question": "Why is the Laspeyres Price Index considered to have an 'upward bias' (overstating inflation)?",
+    "answers": [
+      {
+        "text": "It assumes consumers do not substitute expensive goods for cheaper ones (uses fixed base basket)",
+        "isCorrect": true
+      },
+      {
+        "text": "It uses current quantities which reflect substitution",
+        "isCorrect": false
+      },
+      {
+        "text": "It excludes services",
+        "isCorrect": false
+      },
+      {
+        "text": "It only includes raw materials",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_70",
+    "question": "Which indicator is best for comparing the 'Standard of Living' between two countries?",
+    "answers": [
+      {
+        "text": "Nominal GDP",
+        "isCorrect": false
+      },
+      {
+        "text": "Real GDP",
+        "isCorrect": false
+      },
+      {
+        "text": "GDP per capita in PPS (Purchasing Power Standards)",
+        "isCorrect": true
+      },
+      {
+        "text": "Total National Wealth",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_71",
+    "question": "'Intermediate Consumption' consists of:",
+    "answers": [
+      {
+        "text": "Goods bought by households for final use",
+        "isCorrect": false
+      },
+      {
+        "text": "Goods and services consumed as inputs by a process of production",
+        "isCorrect": true
+      },
+      {
+        "text": "Capital goods (machinery) bought by firms",
+        "isCorrect": false
+      },
+      {
+        "text": "Government transfer payments",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_72",
+    "question": "The 'Unit Labour Cost' is defined as:",
+    "answers": [
+      {
+        "text": "Total Labour Cost / Real Output",
+        "isCorrect": true
+      },
+      {
+        "text": "Total Wages / Number of Employees",
+        "isCorrect": false
+      },
+      {
+        "text": "Real Output / Total Hours Worked",
+        "isCorrect": false
+      },
+      {
+        "text": "CPI / Nominal Wage",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_73",
+    "question": "Which of the following is a 'Flow' variable?",
+    "answers": [
+      {
+        "text": "The total debt of a country on Dec 31st",
+        "isCorrect": false
+      },
+      {
+        "text": "The number of houses in a city",
+        "isCorrect": false
+      },
+      {
+        "text": "The Gross Domestic Product (GDP) generated in 2023",
+        "isCorrect": true
+      },
+      {
+        "text": "The unemployment rate at a specific moment",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_75",
+    "question": "What is the 'Natural Rate of Unemployment'?",
+    "answers": [
+      {
+        "text": "Zero unemployment",
+        "isCorrect": false
+      },
+      {
+        "text": "The rate of unemployment when the economy is in a recession",
+        "isCorrect": false
+      },
+      {
+        "text": "The rate of unemployment consistent with stable inflation (includes frictional and structural unemployment)",
+        "isCorrect": true
+      },
+      {
+        "text": "The rate of unemployment among the youth only",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_76",
+    "question": "'Frictional Unemployment' is caused by:",
+    "answers": [
+      {
+        "text": "A general economic downturn (recession)",
+        "isCorrect": false
+      },
+      {
+        "text": "People moving between jobs or entering the workforce for the first time",
+        "isCorrect": true
+      },
+      {
+        "text": "A mismatch between worker skills and job requirements",
+        "isCorrect": false
+      },
+      {
+        "text": "Seasonal changes in demand",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_77",
+    "question": "'Structural Unemployment' arises from:",
+    "answers": [
+      {
+        "text": "Temporary transitions between jobs",
+        "isCorrect": false
+      },
+      {
+        "text": "A lack of aggregate demand in the economy",
+        "isCorrect": false
+      },
+      {
+        "text": "Fundamental changes in the economy (e.g., technology) making certain skills obsolete",
+        "isCorrect": true
+      },
+      {
+        "text": "Short-term contract expirations",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_78",
+    "question": "The 'Gini Coefficient' measures:",
+    "answers": [
+      {
+        "text": "The rate of inflation",
+        "isCorrect": false
+      },
+      {
+        "text": "The level of income inequality in a population",
+        "isCorrect": true
+      },
+      {
+        "text": "The spatial autocorrelation of income",
+        "isCorrect": false
+      },
+      {
+        "text": "The growth of GDP",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_79",
+    "question": "In the equation of exchange MV = PQ, what does V stand for?",
+    "answers": [
+      {
+        "text": "Value of goods",
+        "isCorrect": false
+      },
+      {
+        "text": "Velocity of money",
+        "isCorrect": true
+      },
+      {
+        "text": "Volume of trade",
+        "isCorrect": false
+      },
+      {
+        "text": "Variance of prices",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_80",
+    "question": "A 'Deflationary Gap' occurs when:",
+    "answers": [
+      {
+        "text": "Actual output is above potential output",
+        "isCorrect": false
+      },
+      {
+        "text": "Actual output is below potential output (demand is insufficient)",
+        "isCorrect": true
+      },
+      {
+        "text": "Inflation is rising",
+        "isCorrect": false
+      },
+      {
+        "text": "Exports exceed imports",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_81",
+    "question": "The 'Infant Mortality Rate' is calculated as:",
+    "answers": [
+      {
+        "text": "(Deaths of infants under 1 year / Total Live Births) * 1000",
+        "isCorrect": true
+      },
+      {
+        "text": "(Deaths of infants under 1 year / Total Population) * 1000",
+        "isCorrect": false
+      },
+      {
+        "text": "(Deaths of children under 5 / Total Live Births) * 1000",
+        "isCorrect": false
+      },
+      {
+        "text": "(Stillbirths / Total Live Births) * 1000",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_82",
+    "question": "'Life Expectancy at Birth' represents:",
+    "answers": [
+      {
+        "text": "The average age at which people currently die",
+        "isCorrect": false
+      },
+      {
+        "text": "The average number of years a newborn is expected to live if current mortality rates continue",
+        "isCorrect": true
+      },
+      {
+        "text": "The maximum age reported in the census",
+        "isCorrect": false
+      },
+      {
+        "text": "The age at which 50% of the population has died",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_83",
+    "question": "The 'Total Fertility Rate' (TFR) is:",
+    "answers": [
+      {
+        "text": "The number of births per 1,000 women",
+        "isCorrect": false
+      },
+      {
+        "text": "The average number of children a woman would have over her lifetime given current age-specific fertility rates",
+        "isCorrect": true
+      },
+      {
+        "text": "The percentage of women who have children",
+        "isCorrect": false
+      },
+      {
+        "text": "The natural growth rate of the population",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_84",
+    "question": "Which population pyramid shape indicates a 'declining' population?",
+    "answers": [
+      {
+        "text": "Wide base, narrow top (Triangle)",
+        "isCorrect": false
+      },
+      {
+        "text": "Straight sides (Rectangle)",
+        "isCorrect": false
+      },
+      {
+        "text": "Narrow base, wider middle/top (Urn/Coffin shape)",
+        "isCorrect": true
+      },
+      {
+        "text": "Wide base, wide top",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_85",
+    "question": "'Urbanization Rate' measures:",
+    "answers": [
+      {
+        "text": "The speed at which cities are built",
+        "isCorrect": false
+      },
+      {
+        "text": "The percentage of the total population living in urban areas",
+        "isCorrect": true
+      },
+      {
+        "text": "The number of cities in a country",
+        "isCorrect": false
+      },
+      {
+        "text": "The ratio of rural to urban income",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_86",
+    "question": "A 'Mega-city' is typically defined as a metropolitan area with a population in excess of:",
+    "answers": [
+      {
+        "text": "1 million",
+        "isCorrect": false
+      },
+      {
+        "text": "5 million",
+        "isCorrect": false
+      },
+      {
+        "text": "10 million",
+        "isCorrect": true
+      },
+      {
+        "text": "20 million",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_87",
+    "question": "'Brain Drain' refers to:",
+    "answers": [
+      {
+        "text": "The loss of memory in aging populations",
+        "isCorrect": false
+      },
+      {
+        "text": "The emigration of highly educated and skilled individuals from a country",
+        "isCorrect": true
+      },
+      {
+        "text": "The movement of students to universities",
+        "isCorrect": false
+      },
+      {
+        "text": "The decline in education quality",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_88",
+    "question": "'Remittances' are:",
+    "answers": [
+      {
+        "text": "Taxes paid by immigrants",
+        "isCorrect": false
+      },
+      {
+        "text": "Funds transferred by migrants to their home country",
+        "isCorrect": true
+      },
+      {
+        "text": "Government subsidies for migration",
+        "isCorrect": false
+      },
+      {
+        "text": "Payments for visa applications",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_89",
+    "question": "Which NUTS level is most commonly used for analyzing 'small regions for specific diagnoses'?",
+    "answers": [
+      {
+        "text": "NUTS 1",
+        "isCorrect": false
+      },
+      {
+        "text": "NUTS 2",
+        "isCorrect": false
+      },
+      {
+        "text": "NUTS 3",
+        "isCorrect": true
+      },
+      {
+        "text": "LAU 2",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_90",
+    "question": "In the European Union, the 'Cohesion Policy' aims to:",
+    "answers": [
+      {
+        "text": "Reduce disparities between the levels of development of various regions",
+        "isCorrect": true
+      },
+      {
+        "text": "Create a single European army",
+        "isCorrect": false
+      },
+      {
+        "text": "Standardize the language spoken in all regions",
+        "isCorrect": false
+      },
+      {
+        "text": "Increase the number of NUTS 1 regions",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_91",
+    "question": "The 'Old Age Dependency Ratio' is calculated as:",
+    "answers": [
+      {
+        "text": "(Population 65+ / Population 15-64) * 100",
+        "isCorrect": true
+      },
+      {
+        "text": "(Population 65+ / Total Population) * 100",
+        "isCorrect": false
+      },
+      {
+        "text": "(Population 65+ / Population 0-14) * 100",
+        "isCorrect": false
+      },
+      {
+        "text": "(Population 0-14 / Population 65+) * 100",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_92",
+    "question": "What is a 'Commuter Belt'?",
+    "answers": [
+      {
+        "text": "A zone of industrial factories",
+        "isCorrect": false
+      },
+      {
+        "text": "The area surrounding a city from which people travel daily to work in the city",
+        "isCorrect": true
+      },
+      {
+        "text": "A region with high unemployment",
+        "isCorrect": false
+      },
+      {
+        "text": "A green zone where no building is allowed",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_93",
+    "question": "'Population Density' is calculated as:",
+    "answers": [
+      {
+        "text": "Total Population / Total Land Area",
+        "isCorrect": true
+      },
+      {
+        "text": "Total Land Area / Total Population",
+        "isCorrect": false
+      },
+      {
+        "text": "Urban Population / Rural Population",
+        "isCorrect": false
+      },
+      {
+        "text": "Number of Households / Total Land Area",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_94",
+    "question": "'Spatial Segregation' refers to:",
+    "answers": [
+      {
+        "text": "The even distribution of population groups across space",
+        "isCorrect": false
+      },
+      {
+        "text": "The unequal distribution of different social groups across space (clustering of groups)",
+        "isCorrect": true
+      },
+      {
+        "text": "The administrative division of a country",
+        "isCorrect": false
+      },
+      {
+        "text": "The process of urbanization",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_95",
+    "question": "Which of the following is a 'Pull Factor' in migration?",
+    "answers": [
+      {
+        "text": "War in the home country",
+        "isCorrect": false
+      },
+      {
+        "text": "High unemployment in the home country",
+        "isCorrect": false
+      },
+      {
+        "text": "Better job opportunities in the destination country",
+        "isCorrect": true
+      },
+      {
+        "text": "Natural disasters in the home country",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_96",
+    "question": "Which of the following is a 'Push Factor' in migration?",
+    "answers": [
+      {
+        "text": "Political stability in the destination country",
+        "isCorrect": false
+      },
+      {
+        "text": "Higher wages in the destination country",
+        "isCorrect": false
+      },
+      {
+        "text": "Poverty and lack of jobs in the home country",
+        "isCorrect": true
+      },
+      {
+        "text": "Better education systems in the destination country",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_97",
+    "question": "'Daily Urban Systems' or 'Functional Urban Areas' are defined based on:",
+    "answers": [
+      {
+        "text": "Historical city walls",
+        "isCorrect": false
+      },
+      {
+        "text": "Commuting flows and economic integration",
+        "isCorrect": true
+      },
+      {
+        "text": "Political voting districts",
+        "isCorrect": false
+      },
+      {
+        "text": "Telephone area codes",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_98",
+    "question": "'Gentrification' describes:",
+    "answers": [
+      {
+        "text": "The decline of inner-city neighborhoods",
+        "isCorrect": false
+      },
+      {
+        "text": "The movement of wealthy people into deteriorating urban areas, improving housing but displacing low-income residents",
+        "isCorrect": true
+      },
+      {
+        "text": "The expansion of suburbs",
+        "isCorrect": false
+      },
+      {
+        "text": "The process of industrialization",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_99",
+    "question": "'Suburbanization' is the process of:",
+    "answers": [
+      {
+        "text": "Population moving from rural areas to city centers",
+        "isCorrect": false
+      },
+      {
+        "text": "Population moving from city centers to the outskirts (suburbs)",
+        "isCorrect": true
+      },
+      {
+        "text": "Population moving from one country to another",
+        "isCorrect": false
+      },
+      {
+        "text": "The decline of small towns",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s3_100",
+    "question": "The 'Demographic Transition Model' describes:",
+    "answers": [
+      {
+        "text": "The migration of people from East to West",
+        "isCorrect": false
+      },
+      {
+        "text": "The transition from high birth/death rates to low birth/death rates as a country develops",
+        "isCorrect": true
+      },
+      {
+        "text": "The change in government political parties",
+        "isCorrect": false
+      },
+      {
+        "text": "The transition from an industrial to a service economy",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_101",
+    "question": "In GeoDa, when you want to create a spatial weights matrix, which menu icon do you click?",
+    "answers": [
+      {
+        "text": "The 'Table' icon",
+        "isCorrect": false
+      },
+      {
+        "text": "The 'W' (Weights Manager) icon",
+        "isCorrect": true
+      },
+      {
+        "text": "The 'Map' icon",
+        "isCorrect": false
+      },
+      {
+        "text": "The 'Scatterplot' icon",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_102",
+    "question": "What is the minimum number of observations required to calculate a valid Moran's I in GeoDa?",
+    "answers": [
+      {
+        "text": "2",
+        "isCorrect": false
+      },
+      {
+        "text": "10",
+        "isCorrect": false
+      },
+      {
+        "text": "30",
+        "isCorrect": true
+      },
+      {
+        "text": "There is no strict software limit, but statistical validity requires a sufficient sample size",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_103",
+    "question": "If you have a shapefile of European countries and you want to include islands like Iceland and Malta in your spatial analysis, which weight matrix is least suitable?",
+    "answers": [
+      {
+        "text": "Distance-based (k-nearest neighbors)",
+        "isCorrect": false
+      },
+      {
+        "text": "Distance-based (threshold distance)",
+        "isCorrect": false
+      },
+      {
+        "text": "Rook Contiguity",
+        "isCorrect": true
+      },
+      {
+        "text": "Kernel weights",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_104",
+    "question": "In a 'Percentile Map', the class corresponding to the '> 99%' percentile represents:",
+    "answers": [
+      {
+        "text": "The top 1% of observations with the highest values",
+        "isCorrect": true
+      },
+      {
+        "text": "The top 99% of observations",
+        "isCorrect": false
+      },
+      {
+        "text": "The observations with values greater than 99",
+        "isCorrect": false
+      },
+      {
+        "text": "The average of the top 1%",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_105",
+    "question": "When performing a 'Univariate Local Moran's I' analysis, which of the following windows is not typically an output option?",
+    "answers": [
+      {
+        "text": "Cluster Map",
+        "isCorrect": false
+      },
+      {
+        "text": "Significance Map",
+        "isCorrect": false
+      },
+      {
+        "text": "Moran Scatter Plot",
+        "isCorrect": false
+      },
+      {
+        "text": "Regression Residuals Plot",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "id": "s4_106",
+    "question": "In the context of spatial lag, if W is row-standardized, what does the spatial lag Wy represent?",
+    "answers": [
+      {
+        "text": "The sum of the neighbors' values",
+        "isCorrect": false
+      },
+      {
+        "text": "The weighted average of the neighbors' values",
+        "isCorrect": true
+      },
+      {
+        "text": "The variance of the neighbors' values",
+        "isCorrect": false
+      },
+      {
+        "text": "The maximum value among neighbors",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_107",
+    "question": "A 'Natural Breaks (Jenks)' classification method in mapping aims to:",
+    "answers": [
+      {
+        "text": "Create classes with an equal number of features",
+        "isCorrect": false
+      },
+      {
+        "text": "Create classes with equal range intervals",
+        "isCorrect": false
+      },
+      {
+        "text": "Maximize the variance between classes and minimize the variance within classes",
+        "isCorrect": true
+      },
+      {
+        "text": "Align class breaks with standard deviation units",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_108",
+    "question": "If the Global Moran’s I is statistically significant and positive, what does the 'Randomization' histogram typically look like?",
+    "answers": [
+      {
+        "text": "The observed I value (vertical line) is in the middle of the distribution",
+        "isCorrect": false
+      },
+      {
+        "text": "The observed I value is far to the right of the reference distribution",
+        "isCorrect": true
+      },
+      {
+        "text": "The observed I value is far to the left of the reference distribution",
+        "isCorrect": false
+      },
+      {
+        "text": "The distribution is flat (uniform)",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_109",
+    "question": "In GeoDa, if you want to check if two variables are spatially correlated (e.g., GDP in one region and Education in its neighbors), you use:",
+    "answers": [
+      {
+        "text": "Univariate Moran's I",
+        "isCorrect": false
+      },
+      {
+        "text": "Bivariate Moran's I",
+        "isCorrect": true
+      },
+      {
+        "text": "Spatial Regression",
+        "isCorrect": false
+      },
+      {
+        "text": "Principal Component Analysis",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_110",
+    "question": "Which of the following is a requirement for the 'Key Variable' when merging a .dbf file with a .csv file in GeoDa?",
+    "answers": [
+      {
+        "text": "It must be a continuous variable",
+        "isCorrect": false
+      },
+      {
+        "text": "It must be unique for every observation (no duplicates)",
+        "isCorrect": true
+      },
+      {
+        "text": "It must be text-only",
+        "isCorrect": false
+      },
+      {
+        "text": "It must be the 'ID' column automatically generated by GeoDa",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_111",
+    "question": "What does a 'Lisa Cluster Map' display?",
+    "answers": [
+      {
+        "text": "Only the statistically significant local clusters (HH, LL, HL, LH)",
+        "isCorrect": true
+      },
+      {
+        "text": "All regions colored by their GDP value",
+        "isCorrect": false
+      },
+      {
+        "text": "The distance between capital cities",
+        "isCorrect": false
+      },
+      {
+        "text": "The raw values of the Moran's I coefficient",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_112",
+    "question": "The 'Hinge' in a Box Map determines:",
+    "answers": [
+      {
+        "text": "The number of classes in the map",
+        "isCorrect": false
+      },
+      {
+        "text": "The threshold for identifying outliers (e.g., 1.5 or 3.0 times the IQR)",
+        "isCorrect": true
+      },
+      {
+        "text": "The center of the map projection",
+        "isCorrect": false
+      },
+      {
+        "text": "The color scheme used",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_113",
+    "question": "In spatial analysis, 'Isolates' refers to:",
+    "answers": [
+      {
+        "text": "Regions with extremely high values",
+        "isCorrect": false
+      },
+      {
+        "text": "Regions with zero values",
+        "isCorrect": false
+      },
+      {
+        "text": "Regions that have no neighbors based on the defined weights matrix",
+        "isCorrect": true
+      },
+      {
+        "text": "Variables that are not correlated with any other variable",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_114",
+    "question": "When calculating a distance-based weight matrix, the 'Euclidean Distance' is calculated based on:",
+    "answers": [
+      {
+        "text": "The driving distance between regions",
+        "isCorrect": false
+      },
+      {
+        "text": "The straight-line distance between the centroids (geometric centers) of the regions",
+        "isCorrect": true
+      },
+      {
+        "text": "The length of the shared border",
+        "isCorrect": false
+      },
+      {
+        "text": "The difference in population size",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_115",
+    "question": "If a spatial weights matrix is 'Row-Standardized', the sum of weights for each row equals:",
+    "answers": [
+      {
+        "text": "0",
+        "isCorrect": false
+      },
+      {
+        "text": "1",
+        "isCorrect": true
+      },
+      {
+        "text": "The number of neighbors",
+        "isCorrect": false
+      },
+      {
+        "text": "N (the total number of observations)",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_116",
+    "question": "'Gross National Income' (GNI) differs from GDP because:",
+    "answers": [
+      {
+        "text": "GNI includes net primary income from abroad (wages, property income)",
+        "isCorrect": true
+      },
+      {
+        "text": "GNI excludes government spending",
+        "isCorrect": false
+      },
+      {
+        "text": "GNI is always smaller than GDP",
+        "isCorrect": false
+      },
+      {
+        "text": "GNI measures the value of stocks, while GDP measures flows",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_117",
+    "question": "The 'Potential GDP' of an economy refers to:",
+    "answers": [
+      {
+        "text": "The maximum possible output an economy can sustain without generating inflation",
+        "isCorrect": true
+      },
+      {
+        "text": "The GDP recorded in the most successful year",
+        "isCorrect": false
+      },
+      {
+        "text": "The GDP forecasted for the next 10 years",
+        "isCorrect": false
+      },
+      {
+        "text": "The GDP if everyone worked 24 hours a day",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_118",
+    "question": "Which of the following would be included in the calculation of GDP?",
+    "answers": [
+      {
+        "text": "The sale of a used car between two neighbors",
+        "isCorrect": false
+      },
+      {
+        "text": "The value of vegetables grown in a garden for personal consumption (in standard non-imputed GDP)",
+        "isCorrect": false
+      },
+      {
+        "text": "The commission paid to a real estate agent for selling a used house",
+        "isCorrect": true
+      },
+      {
+        "text": "Social security payments made by the government to retirees",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_119",
+    "question": "'Structural Change' in an economy typically involves:",
+    "answers": [
+      {
+        "text": "A temporary dip in GDP due to seasonality",
+        "isCorrect": false
+      },
+      {
+        "text": "A long-term shift in the fundamental structure of the economy (e.g., from agriculture to services)",
+        "isCorrect": true
+      },
+      {
+        "text": "A change in the currency exchange rate",
+        "isCorrect": false
+      },
+      {
+        "text": "An increase in the inflation rate for one month",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_120",
+    "question": "The 'Dependency Ratio' is considered a measure of:",
+    "answers": [
+      {
+        "text": "Economic growth",
+        "isCorrect": false
+      },
+      {
+        "text": "The economic burden the productive portion of the population must support",
+        "isCorrect": true
+      },
+      {
+        "text": "The number of students in a country",
+        "isCorrect": false
+      },
+      {
+        "text": "The ratio of exports to imports",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_121",
+    "question": "In the equation GDP = C + I + G + (X - M), what does 'I' stand for?",
+    "answers": [
+      {
+        "text": "Income",
+        "isCorrect": false
+      },
+      {
+        "text": "Interest Rates",
+        "isCorrect": false
+      },
+      {
+        "text": "Investment (Gross Capital Formation)",
+        "isCorrect": true
+      },
+      {
+        "text": "Imports",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_122",
+    "question": "Which index is used to adjust the poverty line for inflation?",
+    "answers": [
+      {
+        "text": "The GDP Deflator",
+        "isCorrect": false
+      },
+      {
+        "text": "The Consumer Price Index (CPI)",
+        "isCorrect": true
+      },
+      {
+        "text": "The Producer Price Index (PPI)",
+        "isCorrect": false
+      },
+      {
+        "text": "The House Price Index",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_123",
+    "question": "'Cost-Push Inflation' is caused by:",
+    "answers": [
+      {
+        "text": "An increase in aggregate demand",
+        "isCorrect": false
+      },
+      {
+        "text": "An increase in the costs of production (e.g., rising oil prices or wages)",
+        "isCorrect": true
+      },
+      {
+        "text": "Printing too much money",
+        "isCorrect": false
+      },
+      {
+        "text": "A decrease in taxes",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_124",
+    "question": "The 'Participation Rate' (or Activity Rate) typically:",
+    "answers": [
+      {
+        "text": "Increases when more students decide to work part-time",
+        "isCorrect": true
+      },
+      {
+        "text": "Decreases when the retirement age is raised",
+        "isCorrect": false
+      },
+      {
+        "text": "Is 100% in most developed countries",
+        "isCorrect": false
+      },
+      {
+        "text": "Is unrelated to demographic aging",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_125",
+    "question": "'Gross Capital Formation' consists of:",
+    "answers": [
+      {
+        "text": "Gross Fixed Capital Formation + Changes in Inventories",
+        "isCorrect": true
+      },
+      {
+        "text": "Government Spending + Taxes",
+        "isCorrect": false
+      },
+      {
+        "text": "Savings + Investment",
+        "isCorrect": false
+      },
+      {
+        "text": "Exports - Imports",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_126",
+    "question": "If the Nominal GDP is 1000 and the Real GDP is 800, the GDP Deflator is:",
+    "answers": [
+      {
+        "text": "80",
+        "isCorrect": false
+      },
+      {
+        "text": "120",
+        "isCorrect": false
+      },
+      {
+        "text": "125",
+        "isCorrect": true
+      },
+      {
+        "text": "200",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_127",
+    "question": "The 'Underemployment Rate' includes:",
+    "answers": [
+      {
+        "text": "Only people who have no job",
+        "isCorrect": false
+      },
+      {
+        "text": "People who are working part-time but would prefer to work full-time",
+        "isCorrect": true
+      },
+      {
+        "text": "People who are retired",
+        "isCorrect": false
+      },
+      {
+        "text": "Students who do not want to work",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_128",
+    "question": "'Remittances' are significant for some economies because:",
+    "answers": [
+      {
+        "text": "They increase the GDP directly",
+        "isCorrect": false
+      },
+      {
+        "text": "They represent a flow of income from workers abroad to their home country, increasing GNI",
+        "isCorrect": true
+      },
+      {
+        "text": "They are a tax paid to the government",
+        "isCorrect": false
+      },
+      {
+        "text": "They reduce the local inflation rate",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_129",
+    "question": "Which of the following is a 'Lagging Indicator' of the economy?",
+    "answers": [
+      {
+        "text": "Stock market returns",
+        "isCorrect": false
+      },
+      {
+        "text": "Unemployment rate (tends to rise after a recession has started)",
+        "isCorrect": true
+      },
+      {
+        "text": "New building permits",
+        "isCorrect": false
+      },
+      {
+        "text": "Consumer confidence",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_130",
+    "question": "The 'Shadow Economy' (or Underground Economy) refers to:",
+    "answers": [
+      {
+        "text": "Economic activities that are illegal or legal but unreported for tax purposes",
+        "isCorrect": true
+      },
+      {
+        "text": "The economy of shadow puppetry",
+        "isCorrect": false
+      },
+      {
+        "text": "The agricultural sector only",
+        "isCorrect": false
+      },
+      {
+        "text": "The mining sector",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_131",
+    "question": "The 'Replacement Level Fertility' is generally considered to be:",
+    "answers": [
+      {
+        "text": "1.0 children per woman",
+        "isCorrect": false
+      },
+      {
+        "text": "2.1 children per woman",
+        "isCorrect": true
+      },
+      {
+        "text": "3.0 children per woman",
+        "isCorrect": false
+      },
+      {
+        "text": "4.5 children per woman",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_132",
+    "question": "'Life Expectancy' is usually higher for:",
+    "answers": [
+      {
+        "text": "Men than women",
+        "isCorrect": false
+      },
+      {
+        "text": "Women than men",
+        "isCorrect": true
+      },
+      {
+        "text": "It is exactly the same for both",
+        "isCorrect": false
+      },
+      {
+        "text": "Rural populations compared to urban populations in all countries",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_133",
+    "question": "Which of the following is a 'NUTS 2' region in Romania?",
+    "answers": [
+      {
+        "text": "Nord-Est",
+        "isCorrect": true
+      },
+      {
+        "text": "Suceava",
+        "isCorrect": false
+      },
+      {
+        "text": "Romania",
+        "isCorrect": false
+      },
+      {
+        "text": "Bacau",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_134",
+    "question": "A 'Population Pyramid' that looks like a rectangle (vertical sides) suggests:",
+    "answers": [
+      {
+        "text": "Rapid population growth",
+        "isCorrect": false
+      },
+      {
+        "text": "Slow or zero population growth",
+        "isCorrect": true
+      },
+      {
+        "text": "A baby boom",
+        "isCorrect": false
+      },
+      {
+        "text": "High mortality rates",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_135",
+    "question": "'Internal Migration' refers to:",
+    "answers": [
+      {
+        "text": "Moving from one country to another",
+        "isCorrect": false
+      },
+      {
+        "text": "Moving from one region to another within the same country",
+        "isCorrect": true
+      },
+      {
+        "text": "Commuting to work daily",
+        "isCorrect": false
+      },
+      {
+        "text": "Tourists visiting a different city",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_136",
+    "question": "The 'Old-Age Dependency Ratio' is calculated as:",
+    "answers": [
+      {
+        "text": "(Population 65+ / Population 15-64) * 100",
+        "isCorrect": true
+      },
+      {
+        "text": "(Population 65+ / Total Population) * 100",
+        "isCorrect": false
+      },
+      {
+        "text": "(Population 0-14 / Population 65+) * 100",
+        "isCorrect": false
+      },
+      {
+        "text": "(Population 15-64 / Population 65+) * 100",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_137",
+    "question": "Which factor does NOT directly affect the size of the labor force?",
+    "answers": [
+      {
+        "text": "Population aging",
+        "isCorrect": false
+      },
+      {
+        "text": "Migration flows",
+        "isCorrect": false
+      },
+      {
+        "text": "The inflation rate",
+        "isCorrect": true
+      },
+      {
+        "text": "Labor market participation of women",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_138",
+    "question": "'Urban Sprawl' refers to:",
+    "answers": [
+      {
+        "text": "The vertical growth of skyscrapers in city centers",
+        "isCorrect": false
+      },
+      {
+        "text": "The uncontrolled expansion of urban areas into the surrounding countryside",
+        "isCorrect": true
+      },
+      {
+        "text": "The decrease in urban population",
+        "isCorrect": false
+      },
+      {
+        "text": "The improvement of public transport",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_139",
+    "question": "The 'Sex Ratio' at birth is typically:",
+    "answers": [
+      {
+        "text": "50 boys to 50 girls",
+        "isCorrect": false
+      },
+      {
+        "text": "Approximately 105 boys to 100 girls",
+        "isCorrect": true
+      },
+      {
+        "text": "Approximately 100 boys to 105 girls",
+        "isCorrect": false
+      },
+      {
+        "text": "90 boys to 100 girls",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_140",
+    "question": "A 'Demographic Dividend' occurs when:",
+    "answers": [
+      {
+        "text": "The birth rate is very high",
+        "isCorrect": false
+      },
+      {
+        "text": "The working-age population is large relative to the dependent population",
+        "isCorrect": true
+      },
+      {
+        "text": "The elderly population is the largest group",
+        "isCorrect": false
+      },
+      {
+        "text": "The government pays a dividend to all citizens",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_141",
+    "question": "If you want to map the 'Unemployment Rate' in GeoDa to see which regions are above or below the national average in standard deviation units, you use:",
+    "answers": [
+      {
+        "text": "A Standard Deviation Map",
+        "isCorrect": true
+      },
+      {
+        "text": "A Quantile Map",
+        "isCorrect": false
+      },
+      {
+        "text": "A Natural Breaks Map",
+        "isCorrect": false
+      },
+      {
+        "text": "A Raw Rate Map",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_142",
+    "question": "To calculate the 'Real Wage Index', you need:",
+    "answers": [
+      {
+        "text": "The Nominal Wage Index and the GDP Deflator",
+        "isCorrect": false
+      },
+      {
+        "text": "The Nominal Wage Index and the Consumer Price Index (CPI)",
+        "isCorrect": true
+      },
+      {
+        "text": "The Unemployment Rate and the CPI",
+        "isCorrect": false
+      },
+      {
+        "text": "The Nominal Wage Index and the Exchange Rate",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_143",
+    "question": "Which of the following is a qualitative variable often used in regional analysis?",
+    "answers": [
+      {
+        "text": "GDP per capita",
+        "isCorrect": false
+      },
+      {
+        "text": "Region Name / ID",
+        "isCorrect": true
+      },
+      {
+        "text": "Population Density",
+        "isCorrect": false
+      },
+      {
+        "text": "Unemployment Rate",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_144",
+    "question": "If specific regions in a dataset have missing values (e.g., -999), how does this affect the Quantile Map in GeoDa?",
+    "answers": [
+      {
+        "text": "It treats -999 as a very low value and puts it in the first quantile",
+        "isCorrect": false
+      },
+      {
+        "text": "It automatically imputes the mean",
+        "isCorrect": false
+      },
+      {
+        "text": "It ignores them or categorizes them separately if defined as missing value codes",
+        "isCorrect": true
+      },
+      {
+        "text": "It crashes the software",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_145",
+    "question": "The 'Rate of Natural Increase' is negative when:",
+    "answers": [
+      {
+        "text": "Deaths exceed Births",
+        "isCorrect": true
+      },
+      {
+        "text": "Births exceed Deaths",
+        "isCorrect": false
+      },
+      {
+        "text": "Emigration exceeds Immigration",
+        "isCorrect": false
+      },
+      {
+        "text": "Immigration exceeds Emigration",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_146",
+    "question": "Which NUTS level is typically used for EU cohesion policy funding eligibility?",
+    "answers": [
+      {
+        "text": "NUTS 1",
+        "isCorrect": false
+      },
+      {
+        "text": "NUTS 2",
+        "isCorrect": true
+      },
+      {
+        "text": "NUTS 3",
+        "isCorrect": false
+      },
+      {
+        "text": "LAU",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_147",
+    "question": "In a 'Scatterplot Matrix' in GeoDa, you can visualize:",
+    "answers": [
+      {
+        "text": "The relationship between multiple pairs of variables simultaneously",
+        "isCorrect": true
+      },
+      {
+        "text": "The spatial location of all variables",
+        "isCorrect": false
+      },
+      {
+        "text": "The time series of one variable",
+        "isCorrect": false
+      },
+      {
+        "text": "The 3D structure of the data",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_148",
+    "question": "'Purchasing Power Parity' (PPP) GDP is usually higher than Nominal GDP in:",
+    "answers": [
+      {
+        "text": "Developed countries with high price levels",
+        "isCorrect": false
+      },
+      {
+        "text": "Developing countries with low price levels (because the cost of living is lower)",
+        "isCorrect": true
+      },
+      {
+        "text": "Countries with high inflation",
+        "isCorrect": false
+      },
+      {
+        "text": "Countries with large populations",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_149",
+    "question": "If the Global Moran's I is 0.4 with a p-value of 0.30, you should conclude:",
+    "answers": [
+      {
+        "text": "There is significant positive autocorrelation",
+        "isCorrect": false
+      },
+      {
+        "text": "There is significant negative autocorrelation",
+        "isCorrect": false
+      },
+      {
+        "text": "There is insufficient evidence to reject the null hypothesis of random distribution",
+        "isCorrect": true
+      },
+      {
+        "text": "The data is perfectly clustered",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": "s4_150",
+    "question": "Which of the following best describes 'Frictional Unemployment'?",
+    "answers": [
+      {
+        "text": "Unemployment caused by workers changing jobs or entering the labor force",
+        "isCorrect": true
+      },
+      {
+        "text": "Unemployment caused by a recession",
+        "isCorrect": false
+      },
+      {
+        "text": "Unemployment caused by automation",
+        "isCorrect": false
+      },
+      {
+        "text": "Unemployment caused by seasonal weather",
+        "isCorrect": false
+      }
+    ]
+  }
+]
